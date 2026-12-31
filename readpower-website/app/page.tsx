@@ -8,7 +8,7 @@ export default function HomePage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-cream-100 to-softpink-50">
+      <section className="relative overflow-hidden bg-gradient-to-b from-primary-50 to-cream-100">
         <div className="max-w-6xl mx-auto px-4 py-16 md:py-24 flex flex-col md:flex-row items-center gap-10">
           <div className="flex-1 text-center md:text-left">
             <h1 className="text-4xl md:text-5xl font-bold text-primary-800 leading-tight mb-4">
@@ -60,7 +60,7 @@ export default function HomePage() {
               key={i}
               className="card p-6 hover:shadow-md transition-shadow"
             >
-              <div className="w-10 h-10 rounded-full bg-softpink-100 flex items-center justify-center text-primary-600 font-bold mb-3">
+              <div className="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 font-bold mb-3">
                 {i + 1}
               </div>
               <p className="text-gray-700">{item}</p>
@@ -79,26 +79,39 @@ export default function HomePage() {
 
       {/* 關於老師 */}
       <section className="bg-cream-100 py-16">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold text-primary-800 mb-6">關於老師</h2>
-          <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            嗨！我是 Reese，讀力閱讀的創辦人。
-          </p>
-          <p className="text-gray-600 leading-relaxed max-w-2xl mx-auto">
-            AI 時代的孩子，最需要的不再只是「記憶力」，而是「思考力」。
-            你能背的，AI 全背得出來，而且更快、更準、更多，卻又真假難辨。
-            因此具備「獨立思考」的能力，才是將來孩子是否能脫穎而出的關鍵。
-            <br />
-            <br />
-            我相信透過閱讀，能讓孩子成為勇於挑戰、不怕失敗的冒險家。
-          </p>
-          <div className="mt-8 inline-block bg-white rounded-2xl px-6 py-4 shadow-sm">
-            <p className="font-medium text-primary-700">
-              六大閱讀核心能力
-            </p>
-            <p className="text-sm text-gray-600 mt-1">
-              重點擷取 · 深度理解 · 歸納整合 · 推斷預測 · 邏輯表達 · 批判思考
-            </p>
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-primary-800 mb-10">關於老師</h2>
+          <div className="flex flex-col md:flex-row items-center gap-10">
+            <div className="flex-1 text-center md:text-left">
+              <p className="text-lg text-gray-700 leading-relaxed mb-6">
+                嗨！我是 Reese，讀力閱讀的創辦人。
+              </p>
+              <p className="text-gray-600 leading-relaxed">
+                AI 時代的孩子，最需要的不再只是「記憶力」，而是「思考力」。
+                你能背的，AI 全背得出來，而且更快、更準、更多，卻又真假難辨。
+                因此具備「獨立思考」的能力，才是將來孩子是否能脫穎而出的關鍵。
+                <br />
+                <br />
+                我相信透過閱讀，能讓孩子成為勇於挑戰、不怕失敗的冒險家。
+              </p>
+              <div className="mt-8 inline-block bg-white rounded-2xl px-6 py-4 shadow-sm">
+                <p className="font-medium text-primary-700">
+                  六大閱讀核心能力
+                </p>
+                <p className="text-sm text-gray-600 mt-1">
+                  重點擷取 · 深度理解 · 歸納整合 · 推斷預測 · 邏輯表達 · 批判思考
+                </p>
+              </div>
+            </div>
+            <div className="flex-1 flex justify-center">
+              <div className="w-full max-w-sm rounded-3xl overflow-hidden shadow-lg">
+                <img
+                  src="/teacher.jpg"
+                  alt="Reese 老師與學生上課照片"
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -109,30 +122,17 @@ export default function HomePage() {
           準備好開始了嗎？
         </h2>
         <p className="text-gray-600 mb-8">
-          小班制教學，1人即開班，最多4人，老師看得見每一個孩子
+          無論是實體課程或講義預購，都可以從官網開始。
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link href="/courses" className="btn-primary">
-            報名實體課程
+            查看實體課程
           </Link>
           <Link href="/login" className="btn-secondary">
             家長登入看影片
           </Link>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="bg-primary-800 text-white py-10">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <div className="font-bold text-xl mb-2">讀力閱讀 · ReadPower</div>
-          <p className="text-primary-200 text-sm mb-4">
-            培養孩子獨立思考與閱讀能力
-          </p>
-          <div className="text-sm text-primary-300">
-            © 2026 讀力閱讀. All rights reserved.
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
