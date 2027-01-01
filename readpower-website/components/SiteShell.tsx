@@ -1,10 +1,5 @@
 import Link from "next/link";
-
-const menu = [
-  ["/", "首頁"],
-  ["/courses", "實體課程"],
-  ["/handouts", "教材訂購"],
-];
+import SiteNav from "@/components/SiteNav";
 
 /** 每一頁共用的頁首、選單和頁尾。active 是目前所在的選單項目。 */
 export default function SiteShell({ active, children }: { active?: string; children: React.ReactNode }) {
@@ -17,16 +12,7 @@ export default function SiteShell({ active, children }: { active?: string; child
             讀力閱讀<span className="nowrap">｜國小閱讀素養</span>
           </span>
         </Link>
-        <nav aria-label="主選單" className="site-nav">
-          {menu.map(([href, label]) => (
-            <Link key={href} href={href} className={href === active ? "active" : undefined}>
-              {label}
-            </Link>
-          ))}
-          <Link href="/login" className="button light">
-            家長登入看影片
-          </Link>
-        </nav>
+        <SiteNav active={active} />
       </header>
       {children}
       <footer className="site-footer">

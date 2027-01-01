@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
+import About from "@/components/About";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -9,10 +10,10 @@ export const metadata: Metadata = {
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
+/** 初級版內頁。進階版完成後，在頁面下方的「進階版」換上圖片。 */
 const samples = [
   ["/images/sample-1.jpg", "注音故事，從福吉的煩惱開始"],
   ["/images/sample-2.jpg", "把不開心的想法，換個角度想"],
-  ["/images/sample-3.jpg", "心情不好時，可以練習的方法"],
 ];
 
 export default function PreorderPage() {
@@ -608,6 +609,7 @@ export default function PreorderPage() {
             >
               先看看講義內頁
             </h2>
+            <h3 className="open-title">🧡 初級版</h3>
             <div className="samples">
               {samples.map(([image, text]) => (
                 <figure key={image}>
@@ -618,7 +620,12 @@ export default function PreorderPage() {
                 </figure>
               ))}
             </div>
-            <p>以上是 🧡 初級版的內頁，點圖片可以放大。</p>
+            <p className="small">點圖片可以放大。</p>
+            <h3 className="open-title">💙 進階版</h3>
+            <div className="samples">
+              <div className="sample-soon">進階版內頁準備中</div>
+              <div className="sample-soon">進階版內頁準備中</div>
+            </div>
           </div>
         </section>
         <section style={{ background: "#D4E6FC" }}>
@@ -1587,65 +1594,7 @@ export default function PreorderPage() {
             <p>感謝每一位家長尊重原創教材，也謝謝您支持讀力閱讀持續為孩子們設計更多優質的閱讀內容。</p>
           </div>
         </section>
-        <section style={{ background: "#D4E6FC" }}>
-          <div
-            style={{
-              boxSizing: "border-box",
-              width: "100%",
-              maxWidth: "960px",
-              margin: "0 auto",
-              padding: "56px 20px",
-            }}
-          >
-            <div>
-              <h2
-                style={{
-                  display: "table",
-                  margin: "0 0 24px",
-                  fontSize: "28px",
-                  lineHeight: "1.5",
-                  padding: "8px 24px",
-                  borderRadius: "14px",
-                  background: "#FBE7A1",
-                }}
-              >
-                關於讀力閱讀
-              </h2>
-              <p>
-                嗨！我是 Reese，讀力閱讀的創辦人。AI 時代的孩子，最需要的不再只是記憶力，而是思考力。
-                <br />
-                我相信，透過閱讀，能讓孩子成為獨立思考、勇於挑戰、不怕失敗的冒險家。
-              </p>
-              <details className="more">
-                <summary>看更多</summary>
-                <p>讓孩子知道，大腦不是一成不變的。只要願意練習、願意嘗試，每個人都有機會慢慢成長。</p>
-                <p>我也希望透過讀力閱讀，陪伴每一個孩子從學會閱讀、透過閱讀學習，到最後學會如何自主學習。</p>
-              </details>
-              <p>
-                <b style={{ fontSize: "20px" }}>希望孩子不只透過閱讀認識世界，也能透過閱讀，更認識自己。</b>
-              </p>
-              <a
-                href="https://line.me/R/ti/p/@133exwni"
-                target="_blank"
-                rel="noopener"
-                style={{
-                  display: "inline-block",
-                  textDecoration: "none",
-                  border: "1.5px solid #52638E",
-                  borderRadius: "99px",
-                  padding: "12px 32px",
-                  fontWeight: "700",
-                  letterSpacing: ".04em",
-                  whiteSpace: "nowrap",
-                  background: "#fff",
-                  color: "#52638E",
-                }}
-              >
-                用 LINE 詢問老師
-              </a>
-            </div>
-          </div>
-        </section>
+        <About />
         <section style={{ background: "#fff" }}>
           <div
             style={{

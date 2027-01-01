@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
+import { TaiwanFlag } from "@/components/Flags";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "神經可塑性教材預購｜讀力閱讀",
+  title: "神經可塑性教材預購 台灣版｜讀力閱讀",
   description: "神經可塑性教材的內容、售價、訂購流程與預購表單。",
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
 const TAIWAN_FORM = "https://aromatic-horn-b46.notion.site/e998b337728a827b9b6481925e0abd99?pvs=105";
-const US_FORM = "https://aromatic-horn-b46.notion.site/1b08b337728a831eb99b018dd0ee0535?pvs=105";
 
 const contents = [
   ["紙本閱讀教材", "故事、插圖和六大閱讀能力的引導問題與練習。"],
@@ -32,45 +32,15 @@ const steps = [
   ["老師確認付款後開通帳號", "登入官網即可觀看影片。"],
 ];
 
-function TaiwanFlag() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 36 24">
-      <path fill="#FE0000" d="M0 0h36v24H0z" />
-      <path fill="#000095" d="M0 0h18v12H0z" />
-      <path
-        fill="#fff"
-        d="m9 1.5.65 2.07L11.25 2.1l-.48 2.12 2.12-.47-1.47 1.6L13.5 6l-2.08.65 1.47 1.6-2.12-.47.48 2.12-1.6-1.47L9 10.5l-.65-2.07-1.6 1.47.48-2.12-2.12.47 1.47-1.6L4.5 6l2.08-.65-1.47-1.6 2.12.47-.48-2.12 1.6 1.47z"
-      />
-      <circle cx="9" cy="6" r="2.5" fill="#000095" />
-      <circle cx="9" cy="6" r="2.1" fill="#fff" />
-    </svg>
-  );
-}
-
-function UsFlag() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 39 26">
-      <path fill="#fff" d="M0 0h39v26H0z" />
-      <path stroke="#B22234" strokeWidth="2" d="M0 1h39M0 5h39M0 9h39M0 13h39M0 17h39M0 21h39M0 25h39" />
-      <path fill="#3C3B6E" d="M0 0h16v14H0z" />
-      <path
-        stroke="#fff"
-        strokeWidth="1.3"
-        strokeLinecap="round"
-        strokeDasharray="0 3"
-        d="M2 2.5h13M3.5 5.5h10M2 8.5h13M3.5 11.5h10"
-      />
-    </svg>
-  );
-}
-
 export default function PreorderPage() {
   return (
     <SiteShell active="/handouts">
       <main className="page preorder">
         <section className="intro">
           <div className="wrap">
-            <h1>神經可塑性教材預購</h1>
+            <h1>
+              神經可塑性教材預購 <span className="nowrap">台灣版</span>
+            </h1>
             <p className="lead">大腦的使用說明書</p>
             <p>專為國小一到六年級設計的繁體中文閱讀教材。跟著小兔子福吉和貓頭鷹博士，一起探索大腦的祕密！</p>
             <p>孩子會知道，能力不是固定不變的。遇到挫折和困難時，可以更理解自己，也學會怎麼幫助自己。</p>
@@ -133,25 +103,14 @@ export default function PreorderPage() {
 
         <section className="wrap">
           <h2>填寫預購表單</h2>
-          <div id="forms" className="pair forms">
-            <div>
-              <a className="form-button dark" href={TAIWAN_FORM} target="_blank" rel="noopener noreferrer">
-                <TaiwanFlag />
-                <span>
-                  台灣預購：<span>填寫預購表單</span>
-                </span>
-              </a>
-              <p>NT$599，免運費</p>
-            </div>
-            <div>
-              <a className="form-button" href={US_FORM} target="_blank" rel="noopener noreferrer">
-                <UsFlag />
-                <span>
-                  美國預購：<span>填寫預購表單</span>
-                </span>
-              </a>
-              <p>費用與寄送方式請見表單</p>
-            </div>
+          <div id="forms" className="forms">
+            <a className="form-button dark" href={TAIWAN_FORM} target="_blank" rel="noopener noreferrer">
+              <TaiwanFlag />
+              <span>
+                台灣預購：<span>填寫預購表單</span>
+              </span>
+            </a>
+            <p>NT$599，免運費</p>
           </div>
           <p className="small">
             請確認 Email 填寫正確，下單連結會寄到這個信箱。若沒收到，請先查看垃圾郵件匣。

@@ -4,6 +4,8 @@ import ActionBar from "@/components/ActionBar";
 import { LINE_URL } from "@/lib/links";
 import Timetable from "@/components/Timetable";
 import { hsinchuClasses } from "@/lib/schedule";
+import CourseFaq from "@/components/CourseFaq";
+import HsinchuPlace from "@/components/HsinchuPlace";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -1119,56 +1121,7 @@ export default function HsinchuPage() {
                 />
               </div>
               <div>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>請假和補課規定</summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    <ul style={{ margin: "0", paddingLeft: "20px" }}>
-                      <li>一期 10 堂，可請假 2 次；請假不補課、不退費</li>
-                      <li>請假 1–2 次：費用抵扣下一期</li>
-                      <li>超過 2 次：超出部分不退費、不補課、不抵扣</li>
-                      <li>國定假日、颱風假、老師事假：課程順延一週</li>
-                      <li>臨時請假請於上課前 12 小時告知</li>
-                      <li>孩子有感冒症狀，請幫孩子請假</li>
-                      <li>每節是獨立主題，請假一堂不影響整體學習</li>
-                    </ul>
-                  </div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>為什麼不提供補課制度？</summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    補課容易讓人覺得缺席沒關係。讀力閱讀重視規律學習與深度體驗：小班每堂都珍貴、凝聚力來自規律出席、思考力需要穩定節奏。
-                  </div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>大班是否可以報名？</summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    目前招收小一到小六。大班孩子即使能順利朗讀，還不太能真正理解文章，建議先親子共讀繪本，小一再來更合適。
-                  </div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>
-                    孩子的程度和年級不同，可以調整班別嗎？
-                  </summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    可以。原則上依年級分班，如果低年級的孩子程度比較好，或高年級的孩子想先打好基礎，都可以先和老師商量，再決定分班。老師也會參考閱讀能力測驗的結果。
-                  </div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>和學校課綱有關嗎？</summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    教材著重國學經典、世界名著，和課綱沒有直接關係。培養思考力、表達力、批判思考，讓孩子真的懂為什麼、表達更有邏輯、敢問問題、主動思考。成績不一定直接影響，但學習興趣和理解深度會明顯提升。
-                  </div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>臨時插班會跟不上嗎？</summary>
-                  <div style={{ paddingTop: "8px" }}>不會。每節都是獨立主題，隨時加入都可以。</div>
-                </details>
-                <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
-                  <summary style={{ fontWeight: "700", cursor: "pointer" }}>課前需要買書或教材嗎？</summary>
-                  <div style={{ paddingTop: "8px" }}>
-                    不需要。老師自編講義包含在學費內；市售閱讀評量依孩子程度選購，需額外收費。評量的練習與討論是課程的一部分。
-                  </div>
-                </details>
+                <CourseFaq />
               </div>
             </div>
           </div>
@@ -1550,99 +1503,7 @@ export default function HsinchuPage() {
             >
               上課地點
             </h2>
-            <h3
-              style={{
-                display: "table",
-                margin: "0 0 12px",
-                fontSize: "20px",
-                lineHeight: "1.5",
-                padding: "4px 16px",
-                borderRadius: "10px",
-                background: "#F6C9D5",
-              }}
-            >
-              教室地址
-            </h3>
-            <p>
-              新竹市東區關東路 310 號<br />
-              新莊車站入口右邊，機車停車位走到底最右邊邊間，看到木門和很大落地窗就是囉～
-            </p>
-            <p>
-              <a
-                href="https://maps.app.goo.gl/g6dqhUyKJDpgRBXj7"
-                target="_blank"
-                rel="noopener"
-                style={{ color: "#52638E", fontWeight: "700" }}
-              >
-                打開 Google 地圖
-              </a>
-            </p>
-            <h3
-              style={{
-                display: "table",
-                margin: "32px 0 12px",
-                fontSize: "20px",
-                lineHeight: "1.5",
-                padding: "4px 16px",
-                borderRadius: "10px",
-                background: "#F6C9D5",
-              }}
-            >
-              怎麼走到教室
-            </h3>
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))",
-                gap: "24px",
-              }}
-            >
-              <figure style={{ margin: "0" }}>
-                <img
-                  src="/images/way1.jpg"
-                  alt="關新路到底，看到新莊車站，右轉進機車停車場"
-                  style={{
-                    display: "block",
-                    width: "100%",
-                    aspectRatio: "4/3",
-                    objectFit: "contain",
-                    background: "#D4E6FC",
-                    borderRadius: "16px",
-                  }}
-                />
-                <figcaption>關新路到底，看到新莊車站，右轉進機車停車場</figcaption>
-              </figure>
-              <figure style={{ margin: "0" }}>
-                <img
-                  src="/images/way2.jpg"
-                  alt="停車場走到底，最右邊那間（被植物遮住）"
-                  style={{
-                    display: "block",
-                    width: "100%",
-                    aspectRatio: "4/3",
-                    objectFit: "contain",
-                    background: "#D4E6FC",
-                    borderRadius: "16px",
-                  }}
-                />
-                <figcaption>停車場走到底，最右邊那間（被植物遮住）</figcaption>
-              </figure>
-              <figure style={{ margin: "0" }}>
-                <img
-                  src="/images/way3.jpg"
-                  alt="鞋子放外面就能進來，室內有拖地"
-                  style={{
-                    display: "block",
-                    width: "100%",
-                    aspectRatio: "4/3",
-                    objectFit: "contain",
-                    background: "#D4E6FC",
-                    borderRadius: "16px",
-                  }}
-                />
-                <figcaption>鞋子放外面就能進來，室內有拖地</figcaption>
-              </figure>
-            </div>
+            <HsinchuPlace />
           </div>
         </section>
         <ActionBar

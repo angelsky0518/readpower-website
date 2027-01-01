@@ -61,14 +61,14 @@ export default function VideosPage() {
 
   if (loading) {
     return (
-      <SiteShell>
+      <SiteShell active="/login">
         <main className="page narrow center">檢查登入狀態中…</main>
       </SiteShell>
     );
   }
 
   return (
-    <SiteShell>
+    <SiteShell active="/login">
       <main className="page wrap" style={{ paddingBottom: 56 }}>
         <div className="videos-top">
           <h1>講義搭配影片</h1>

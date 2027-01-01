@@ -40,7 +40,7 @@ export default function LoginPage() {
   };
 
   return (
-    <SiteShell>
+    <SiteShell active="/login">
       <main className="page narrow">
         <div className="panel">
           <h1>家長登入</h1>
