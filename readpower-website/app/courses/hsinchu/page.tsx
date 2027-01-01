@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ActionBar from "@/components/ActionBar";
+import { LINE_URL } from "@/lib/links";
+import Timetable from "@/components/Timetable";
+import { hsinchuClasses } from "@/lib/schedule";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "新竹正式課程｜讀力閱讀",
   description: "新竹小班制閱讀思考課的課表、費用、報名流程與上課地點。",
+  openGraph: { images: ["/images/share-courses.jpg"] },
 };
 
 export default function HsinchuPage() {
@@ -49,24 +54,19 @@ export default function HsinchuPage() {
                   新竹正式課程
                 </h1>
                 <p>用古今中外的經典故事培養閱讀素養。小班制，每個時段 1 人即開班，最多 4 人。</p>
-                <a
-                  target="_blank"
-                  rel="noopener"
-                  href="https://aromatic-horn-b46.notion.site/36f8b337728a8020bfb5cbc1a0810f79?pvs=105"
-                  style={{
-                    display: "inline-block",
-                    textDecoration: "none",
-                    border: "1.5px solid #52638E",
-                    borderRadius: "99px",
-                    padding: "12px 32px",
-                    fontWeight: "700",
-                    letterSpacing: ".08em",
-                    background: "#52638E",
-                    color: "#fff",
-                  }}
-                >
-                  報名新竹正式課程
-                </a>
+                <div id="signup" className="actions">
+                  <a
+                    href="https://aromatic-horn-b46.notion.site/36f8b337728a8020bfb5cbc1a0810f79?pvs=105"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="button"
+                  >
+                    報名新竹正式課程
+                  </a>
+                  <a href={LINE_URL} target="_blank" rel="noopener noreferrer" className="button light">
+                    先用 LINE 問老師
+                  </a>
+                </div>
               </div>
               <div style={{ borderRadius: "16px", overflow: "hidden" }}>
                 <img
@@ -110,532 +110,7 @@ export default function HsinchuPage() {
                 <b style={{ color: "#0A66D6" }}>💙 進階班（小四～小六）</b>
               </span>
             </p>
-            <div style={{ overflowX: "auto" }}>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "15px" }}>
-                <tbody>
-                  <tr>
-                    <th
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                        background: "#F6C9D5",
-                      }}
-                    >
-                      星期
-                    </th>
-                    <th
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                        background: "#F6C9D5",
-                      }}
-                    >
-                      早上
-                    </th>
-                    <th
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                        background: "#F6C9D5",
-                      }}
-                    >
-                      下午
-                    </th>
-                    <th
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                        background: "#F6C9D5",
-                      }}
-                    >
-                      晚上
-                    </th>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      一
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      二
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 18:30–20:00 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      三
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 13:30–15:00 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                      <br />
-                      <span style={{ color: "#0A66D6" }}>
-                        <b>💙 進階</b>
-                        {" 15:30–17:00"}
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#0A66D6" }}>
-                        <b>💙 進階</b>
-                        {" 18:30–20:00"}
-                      </span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      四
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 13:30–15:00"}
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      五
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 13:30–15:00"}
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 18:40–20:10 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      六
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#0A66D6" }}>
-                        <b>💙 進階</b>
-                        {" 8:15–9:45 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                      <br />
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 10:00–11:30 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 13:00–14:30 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                      <br />
-                      <span style={{ color: "#0A66D6" }}>
-                        <b>💙 進階</b>
-                        {" 15:00–16:30 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 18:00–19:30 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      日
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      <span style={{ color: "#C25700" }}>
-                        <b>🧡 初級</b>
-                        {" 10:00–11:30 "}
-                        <span
-                          style={{
-                            display: "inline-block",
-                            background: "#52638E",
-                            color: "#fff",
-                            fontSize: "13px",
-                            fontWeight: "700",
-                            lineHeight: "1.6",
-                            padding: "0 9px",
-                            borderRadius: "7px",
-                            whiteSpace: "nowrap",
-                          }}
-                        >
-                          滿班
-                        </span>
-                      </span>
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                    <td
-                      style={{
-                        border: "2px solid #B7CAE3",
-                        padding: "10px 12px",
-                        textAlign: "left",
-                        verticalAlign: "top",
-                      }}
-                    >
-                      －
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+            <Timetable classes={hsinchuClasses} />
             <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
               <summary style={{ fontWeight: "700", cursor: "pointer" }}>116 年老師放假日</summary>
               <div style={{ paddingTop: "8px" }}>
@@ -1135,7 +610,13 @@ export default function HsinchuPage() {
               <li>每期 10 堂，每堂 1.5 小時</li>
               <li>費用包含老師自編專屬教材，市售教材費另計</li>
               <li>一次繳一期 10 堂；試上課於當日下課後繳費</li>
-              <li>完成線上報名後，加入官方 LINE 確認報名狀態</li>
+              <li>
+                完成線上報名後，
+                <a href={LINE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
+                  加入官方 LINE
+                </a>{" "}
+                確認報名狀態
+              </li>
               <li>可用現金，或加老師私人 LINE 繳費</li>
             </ul>
             <h3
@@ -1371,7 +852,11 @@ export default function HsinchuPage() {
               分班與閱讀能力檢測
             </h3>
             <p>
-              依年級分班。正式上課進行「閱讀能力檢測」，評估六大能力的相對弱項，提供加強方向與短期目標；此後每期第二堂課複測，追蹤成長。
+              <b>依年級分班：</b>
+              小一到小三上初級班，小四到小六上進階班。如果您覺得孩子的程度比同年級好，或目前還跟不上，可以先和老師商量，再決定分班。
+            </p>
+            <p>
+              正式上課進行「閱讀能力檢測」，評估六大能力的相對弱項，提供加強方向與短期目標；此後每期第二堂課複測，追蹤成長。
             </p>
             <figure style={{ margin: "20px 0 0" }}>
               <div style={{ overflowX: "auto", border: "2px solid #B7CAE3", borderRadius: "12px" }}>
@@ -1662,10 +1147,10 @@ export default function HsinchuPage() {
                 </details>
                 <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
                   <summary style={{ fontWeight: "700", cursor: "pointer" }}>
-                    低年級閱讀能力好，能上進階班嗎？
+                    孩子的程度和年級不同，可以調整班別嗎？
                   </summary>
                   <div style={{ paddingTop: "8px" }}>
-                    報名後會做閱讀能力測驗。初級班測驗接近滿分，可詢問老師進行進階班測驗，評估後與家長討論是否直上。
+                    可以。原則上依年級分班，如果低年級的孩子程度比較好，或高年級的孩子想先打好基礎，都可以先和老師商量，再決定分班。老師也會參考閱讀能力測驗的結果。
                   </div>
                 </details>
                 <details style={{ borderBottom: "1px solid #B7CAE3", padding: "14px 0" }}>
@@ -1896,7 +1381,7 @@ export default function HsinchuPage() {
                         verticalAlign: "top",
                       }}
                     >
-                      按閱讀能力分班
+                      依年級分班，可和老師商量調整
                     </td>
                     <td
                       style={{
@@ -1906,7 +1391,7 @@ export default function HsinchuPage() {
                         verticalAlign: "top",
                       }}
                     >
-                      年級分班
+                      固定依年級分班
                     </td>
                   </tr>
                   <tr>
@@ -2160,6 +1645,16 @@ export default function HsinchuPage() {
             </div>
           </div>
         </section>
+        <ActionBar
+          watch={["signup"]}
+          actions={[
+            {
+              href: "https://aromatic-horn-b46.notion.site/36f8b337728a8020bfb5cbc1a0810f79?pvs=105",
+              label: "報名新竹課程",
+            },
+            { href: LINE_URL, label: "用 LINE 問老師", light: true },
+          ]}
+        />
       </main>
     </SiteShell>
   );

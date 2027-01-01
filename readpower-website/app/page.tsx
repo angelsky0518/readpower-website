@@ -26,6 +26,9 @@ export default function HomePage() {
         >
           <div>
             <h1 style={{ margin: "0", lineHeight: "1.4", fontSize: "56px" }}>讀出思考力</h1>
+            <p style={{ margin: "8px 0 0", fontSize: "20px", fontWeight: "700" }}>
+              小一到小六｜<span style={{ display: "inline-block" }}>新竹小班閱讀課，最多 4 人</span>
+            </p>
             <p style={{ fontSize: "18px" }}>
               用古今中外的經典故事，訓練孩子的六大閱讀核心能力，讓孩子成為勇於挑戰、不怕失敗的冒險家。
             </p>

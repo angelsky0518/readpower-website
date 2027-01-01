@@ -1,11 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ActionBar from "@/components/ActionBar";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "神經可塑性講義介紹｜讀力閱讀",
   description: "大腦的使用說明書：專為國小一到六年級設計的繁體中文閱讀教材。",
+  openGraph: { images: ["/images/share-handouts.jpg"] },
 };
+
+const samples = [
+  ["/images/sample-1.jpg", "注音故事，從福吉的煩惱開始"],
+  ["/images/sample-2.jpg", "把不開心的想法，換個角度想"],
+  ["/images/sample-3.jpg", "心情不好時，可以練習的方法"],
+];
 
 export default function PreorderPage() {
   return (
@@ -50,12 +58,15 @@ export default function PreorderPage() {
                   神經可塑性
                 </h1>
                 <p style={{ margin: "0", fontSize: "24px", fontWeight: "700" }}>大腦的使用說明書</p>
+                <p style={{ fontSize: "18px" }}>
+                  <b>教孩子遇到挫折時，怎麼調整自己。</b>
+                </p>
                 <p>繁體中文閱讀教材 × 跨領域知識 × 六大閱讀核心能力</p>
                 <p>跟著小兔子福吉與白色貓頭鷹博士，一起探索大腦的祕密！</p>
                 <p>
                   <b>請選擇寄送地區</b>
                 </p>
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
+                <div id="buy" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div
                     style={{
                       background: "#fff",
@@ -278,11 +289,14 @@ export default function PreorderPage() {
             <p>
               <b>讓孩子透過閱讀，看見真實世界的樣子。</b>
             </p>
-            <p>
-              我會從大人的書架上，挑選值得孩子閱讀的經典書籍，將深奧的知識轉化為孩子能理解的內容，陪著孩子一起閱讀、討論與思考。
-            </p>
-            <p>因為大人的書裡，裝著許多真實世界的問題，而這些問題，往往是課本裡沒有教的。</p>
-            <p>我們不急著給孩子答案，而是透過閱讀，讓孩子學會提出問題、理解世界，並逐漸形成自己的觀點。</p>
+            <details className="more">
+              <summary>看老師怎麼挑書</summary>
+              <p>
+                我會從大人的書架上，挑選值得孩子閱讀的經典書籍，將深奧的知識轉化為孩子能理解的內容，陪著孩子一起閱讀、討論與思考。
+              </p>
+              <p>因為大人的書裡，裝著許多真實世界的問題，而這些問題，往往是課本裡沒有教的。</p>
+              <p>我們不急著給孩子答案，而是透過閱讀，讓孩子學會提出問題、理解世界，並逐漸形成自己的觀點。</p>
+            </details>
           </div>
         </section>
         <section style={{ background: "#fff" }}>
@@ -320,13 +334,16 @@ export default function PreorderPage() {
                 <p>
                   曾經有孩子一來上我的閱讀課，就對我說：<b>「老師，我覺得我好爛。」</b>
                 </p>
-                <p>
-                  那時候我就在想，如果孩子能更早認識自己的大腦，知道自己的能力並不是固定不變的，是不是就能在面對困難時，少一點自我否定，多一點勇氣去嘗試？
-                </p>
-                <p>因此，我將自己非常喜歡的《神經可塑性》一書中的相關知識，轉化為適合孩子閱讀的教材。</p>
-                <p>
-                  我認為，神經可塑性就像是一本「大腦的使用說明書」，越早讓孩子認識自己的大腦，就越有機會讓這些知識在未來的學習與生活中發揮價值。
-                </p>
+                <details className="more">
+                  <summary>看老師為什麼設計這份講義</summary>
+                  <p>
+                    那時候我就在想，如果孩子能更早認識自己的大腦，知道自己的能力並不是固定不變的，是不是就能在面對困難時，少一點自我否定，多一點勇氣去嘗試？
+                  </p>
+                  <p>因此，我將自己非常喜歡的《神經可塑性》一書中的相關知識，轉化為適合孩子閱讀的教材。</p>
+                  <p>
+                    我認為，神經可塑性就像是一本「大腦的使用說明書」，越早讓孩子認識自己的大腦，就越有機會讓這些知識在未來的學習與生活中發揮價值。
+                  </p>
+                </details>
               </div>
               <div
                 style={{
@@ -566,6 +583,42 @@ export default function PreorderPage() {
             <p>
               <b>重點擷取｜深度理解｜歸納整合｜推斷預測｜邏輯表達｜批判思考</b>
             </p>
+          </div>
+        </section>
+        <section style={{ background: "#fff" }}>
+          <div
+            style={{
+              boxSizing: "border-box",
+              width: "100%",
+              maxWidth: "960px",
+              margin: "0 auto",
+              padding: "56px 20px",
+            }}
+          >
+            <h2
+              style={{
+                display: "table",
+                margin: "0 0 24px",
+                fontSize: "28px",
+                lineHeight: "1.5",
+                padding: "8px 24px",
+                borderRadius: "14px",
+                background: "#FBE7A1",
+              }}
+            >
+              先看看講義內頁
+            </h2>
+            <div className="samples">
+              {samples.map(([image, text]) => (
+                <figure key={image}>
+                  <a href={image} target="_blank" rel="noopener noreferrer">
+                    <img src={image} alt={`初級版內頁：${text}`} loading="lazy" />
+                  </a>
+                  <figcaption>{text}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p>以上是 🧡 初級版的內頁，點圖片可以放大。</p>
           </div>
         </section>
         <section style={{ background: "#D4E6FC" }}>
@@ -1101,12 +1154,16 @@ export default function PreorderPage() {
                 >
                   1. 實體閱讀教材
                 </h3>
-                <ul style={{ margin: "0", paddingLeft: "20px" }}>
-                  <li>學生專用紙本閱讀講義。</li>
-                  <li>精緻故事插圖及生活化情境。</li>
-                  <li>🧡 初級版附注音，💙 進階版不附注音。</li>
-                  <li>依照不同學習階段設計的六大閱讀能力引導問題與練習。</li>
-                </ul>
+                <p style={{ margin: 0 }}>紙本閱讀講義，有故事插圖和六大閱讀能力練習。</p>
+                <details className="more">
+                  <summary>看詳細內容</summary>
+                  <ul style={{ margin: "0", paddingLeft: "20px" }}>
+                    <li>學生專用紙本閱讀講義。</li>
+                    <li>精緻故事插圖及生活化情境。</li>
+                    <li>🧡 初級版附注音，💙 進階版不附注音。</li>
+                    <li>依照不同學習階段設計的六大閱讀能力引導問題與練習。</li>
+                  </ul>
+                </details>
               </div>
               <div
                 style={{
@@ -1129,13 +1186,17 @@ export default function PreorderPage() {
                 >
                   2. 家長閱讀引導與提問指南
                 </h3>
-                <ul style={{ margin: "0", paddingLeft: "20px" }}>
-                  <li>提供文章相關問題與參考回答。</li>
-                  <li>提供延伸提問與討論方向。</li>
-                  <li>協助家長引導孩子理解、思考及表達。</li>
-                  <li>依照初級與進階版本，提供不同的閱讀引導方式。</li>
-                </ul>
-                <p>即使家長沒有教學經驗，也可以參考指南，在家陪伴孩子進行閱讀討論。</p>
+                <p style={{ margin: 0 }}>問題、參考回答和延伸討論方向，不用自己備課。</p>
+                <details className="more">
+                  <summary>看詳細內容</summary>
+                  <ul style={{ margin: "0", paddingLeft: "20px" }}>
+                    <li>提供文章相關問題與參考回答。</li>
+                    <li>提供延伸提問與討論方向。</li>
+                    <li>協助家長引導孩子理解、思考及表達。</li>
+                    <li>依照初級與進階版本，提供不同的閱讀引導方式。</li>
+                  </ul>
+                  <p>即使家長沒有教學經驗，也可以參考指南，在家陪伴孩子進行閱讀討論。</p>
+                </details>
               </div>
               <div
                 style={{
@@ -1158,11 +1219,15 @@ export default function PreorderPage() {
                 >
                   3. Reese 老師全文朗讀影片
                 </h3>
-                <p>
-                  由 Reese
-                  老師親自朗讀整篇文章。孩子可以一邊聆聽、一邊閱讀紙本教材，減少文字閱讀帶來的阻礙，也能依照自己的需求使用影片。
-                </p>
-                <p>特別適合正在建立繁體中文閱讀能力、對部分中文詞彙較不熟悉，或需要聽讀輔助的孩子。</p>
+                <p style={{ margin: 0 }}>孩子可以一邊聽，一邊讀紙本教材。</p>
+                <details className="more">
+                  <summary>看詳細內容</summary>
+                  <p>
+                    由 Reese
+                    老師親自朗讀整篇文章。孩子可以一邊聆聽、一邊閱讀紙本教材，減少文字閱讀帶來的阻礙，也能依照自己的需求使用影片。
+                  </p>
+                  <p>特別適合正在建立繁體中文閱讀能力、對部分中文詞彙較不熟悉，或需要聽讀輔助的孩子。</p>
+                </details>
               </div>
               <div
                 style={{
@@ -1185,19 +1250,23 @@ export default function PreorderPage() {
                 >
                   4. 家長教材使用教學影片
                 </h3>
-                <p>由 Reese 老師親自示範如何使用教材，以及如何依照孩子的學習階段進行引導。</p>
-                <ul style={{ margin: "0", paddingLeft: "20px" }}>
-                  <li>如何安排孩子的閱讀學習。</li>
-                  <li>如何使用家長陪讀提問指南。</li>
-                  <li>如何透過提問引導孩子理解文章。</li>
-                  <li>如何引導孩子思考，而不是直接告訴孩子答案。</li>
-                  <li>如何幫助孩子清楚表達自己的想法。</li>
-                </ul>
-                <p>
-                  🧡 初級版著重於親子陪讀、閱讀理解、提問及表達。
-                  <br />
-                  💙 進階版著重於自主閱讀、引發好奇心、深度討論與探究學習。
-                </p>
+                <p style={{ margin: 0 }}>老師親自示範怎麼使用教材、怎麼引導孩子。</p>
+                <details className="more">
+                  <summary>看詳細內容</summary>
+                  <p>由 Reese 老師親自示範如何使用教材，以及如何依照孩子的學習階段進行引導。</p>
+                  <ul style={{ margin: "0", paddingLeft: "20px" }}>
+                    <li>如何安排孩子的閱讀學習。</li>
+                    <li>如何使用家長陪讀提問指南。</li>
+                    <li>如何透過提問引導孩子理解文章。</li>
+                    <li>如何引導孩子思考，而不是直接告訴孩子答案。</li>
+                    <li>如何幫助孩子清楚表達自己的想法。</li>
+                  </ul>
+                  <p>
+                    🧡 初級版著重於親子陪讀、閱讀理解、提問及表達。
+                    <br />
+                    💙 進階版著重於自主閱讀、引發好奇心、深度討論與探究學習。
+                  </p>
+                </details>
               </div>
             </div>
           </div>
@@ -1231,13 +1300,16 @@ export default function PreorderPage() {
             <p>
               因此，我希望提供給大家的不只是一份閱讀講義，而是一套包含紙本教材、家長引導指南與教學影片的閱讀教育方案。
             </p>
-            <p>
-              我的教學影片並不是單純讓孩子坐在螢幕前聽老師講課，而是希望透過家長教學影片，將我在實體課堂中的閱讀引導方法分享給家長。
-            </p>
-            <p>
-              家長不需要自己從頭備課，也不需要知道所有問題的答案，而是可以跟著我提供的方法，陪伴孩子一起閱讀、討論與探索。
-            </p>
-            <p>我希望這套教材教育的不只是孩子，也能讓家長學會一套可以長期運用的閱讀引導方法。</p>
+            <details className="more">
+              <summary>看更多引導方式</summary>
+              <p>
+                我的教學影片並不是單純讓孩子坐在螢幕前聽老師講課，而是希望透過家長教學影片，將我在實體課堂中的閱讀引導方法分享給家長。
+              </p>
+              <p>
+                家長不需要自己從頭備課，也不需要知道所有問題的答案，而是可以跟著我提供的方法，陪伴孩子一起閱讀、討論與探索。
+              </p>
+              <p>我希望這套教材教育的不只是孩子，也能讓家長學會一套可以長期運用的閱讀引導方法。</p>
+            </details>
           </div>
         </section>
         <section style={{ background: "#D4E6FC" }}>
@@ -1543,8 +1615,11 @@ export default function PreorderPage() {
                 <br />
                 我相信，透過閱讀，能讓孩子成為獨立思考、勇於挑戰、不怕失敗的冒險家。
               </p>
-              <p>讓孩子知道，大腦不是一成不變的。只要願意練習、願意嘗試，每個人都有機會慢慢成長。</p>
-              <p>我也希望透過讀力閱讀，陪伴每一個孩子從學會閱讀、透過閱讀學習，到最後學會如何自主學習。</p>
+              <details className="more">
+                <summary>看更多</summary>
+                <p>讓孩子知道，大腦不是一成不變的。只要願意練習、願意嘗試，每個人都有機會慢慢成長。</p>
+                <p>我也希望透過讀力閱讀，陪伴每一個孩子從學會閱讀、透過閱讀學習，到最後學會如何自主學習。</p>
+              </details>
               <p>
                 <b style={{ fontSize: "20px" }}>希望孩子不只透過閱讀認識世界，也能透過閱讀，更認識自己。</b>
               </p>
@@ -1569,6 +1644,46 @@ export default function PreorderPage() {
             </div>
           </div>
         </section>
+        <section style={{ background: "#fff" }}>
+          <div
+            style={{
+              boxSizing: "border-box",
+              width: "100%",
+              maxWidth: "960px",
+              margin: "0 auto",
+              padding: "56px 20px",
+            }}
+          >
+            <h2
+              style={{
+                display: "table",
+                margin: "0 0 24px",
+                fontSize: "28px",
+                lineHeight: "1.5",
+                padding: "8px 24px",
+                borderRadius: "14px",
+                background: "#FBE7A1",
+              }}
+            >
+              準備好一起讀了嗎？
+            </h2>
+            <div id="buy-again" className="actions">
+              <Link href="/preorder" className="button">
+                台灣版預購
+              </Link>
+              <Link href="/handouts/us" className="button sky">
+                美國版訂購
+              </Link>
+            </div>
+          </div>
+        </section>
+        <ActionBar
+          watch={["buy", "buy-again"]}
+          actions={[
+            { href: "/preorder", label: "台灣版預購" },
+            { href: "/handouts/us", label: "美國版訂購", light: true },
+          ]}
+        />
       </main>
     </SiteShell>
   );

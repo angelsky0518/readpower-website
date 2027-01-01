@@ -23,7 +23,7 @@ export default function SiteShell({ active, children }: { active?: string; child
               {label}
             </Link>
           ))}
-          <Link href="/login" className="button">
+          <Link href="/login" className="button light">
             家長登入看影片
           </Link>
         </nav>

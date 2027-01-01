@@ -5,6 +5,7 @@ import SiteShell from "@/components/SiteShell";
 export const metadata: Metadata = {
   title: "講義訂閱｜讀力閱讀",
   description: "讓家長在家也能引導孩子閱讀的講義，現在可以預購神經可塑性。",
+  openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
 export default function HandoutsPage() {

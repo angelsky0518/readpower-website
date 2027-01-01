@@ -5,6 +5,7 @@ import SiteShell from "@/components/SiteShell";
 export const metadata: Metadata = {
   title: "實體課程｜讀力閱讀",
   description: "新竹正式課程與台中過年三日班，小班制閱讀思考課。",
+  openGraph: { images: ["/images/share-courses.jpg"] },
 };
 
 export default function CoursesPage() {

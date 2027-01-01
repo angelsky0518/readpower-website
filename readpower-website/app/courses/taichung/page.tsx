@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ActionBar from "@/components/ActionBar";
+import { LINE_URL } from "@/lib/links";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "台中過年三日班｜讀力閱讀",
   description: "台中過年三日閱讀思考班的時段、費用與報名方式。",
+  openGraph: { images: ["/images/share-courses.jpg"] },
 };
 
 export default function TaichungPage() {
@@ -49,24 +52,19 @@ export default function TaichungPage() {
                   台中過年三日班
                 </h1>
                 <p>過年期間的閱讀思考課，連續三天，每天 2 小時。3 人開班，最多 5 人。</p>
-                <a
-                  target="_blank"
-                  rel="noopener"
-                  href="https://aromatic-horn-b46.notion.site/5268b337728a82fdab6481f7b0e8d828"
-                  style={{
-                    display: "inline-block",
-                    textDecoration: "none",
-                    border: "1.5px solid #52638E",
-                    borderRadius: "99px",
-                    padding: "12px 32px",
-                    fontWeight: "700",
-                    letterSpacing: ".08em",
-                    background: "#D4E6FC",
-                    color: "#52638E",
-                  }}
-                >
-                  報名台中過年班
-                </a>
+                <div id="signup" className="actions">
+                  <a
+                    href="https://aromatic-horn-b46.notion.site/5268b337728a82fdab6481f7b0e8d828"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="button sky"
+                  >
+                    報名台中過年班
+                  </a>
+                  <a href={LINE_URL} target="_blank" rel="noopener noreferrer" className="button light">
+                    先用 LINE 問老師
+                  </a>
+                </div>
               </div>
               <div style={{ borderRadius: "16px", overflow: "hidden" }}>
                 <img
@@ -792,6 +790,16 @@ export default function TaichungPage() {
             </div>
           </div>
         </section>
+        <ActionBar
+          watch={["signup"]}
+          actions={[
+            {
+              href: "https://aromatic-horn-b46.notion.site/5268b337728a82fdab6481f7b0e8d828",
+              label: "報名台中過年班",
+            },
+            { href: LINE_URL, label: "用 LINE 問老師", light: true },
+          ]}
+        />
       </main>
     </SiteShell>
   );

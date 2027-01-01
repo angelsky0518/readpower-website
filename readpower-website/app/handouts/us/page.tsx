@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ActionBar from "@/components/ActionBar";
+import { LINE_URL } from "@/lib/links";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "神經可塑性 美國版｜讀力閱讀",
   description: "美國地區的教材訂購步驟、費用與出貨時間。",
+  openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
 export default function BuyUSPage() {
@@ -108,24 +111,19 @@ export default function BuyUSPage() {
               <b style={{ fontSize: "36px" }}>US$49</b>／組，境內免運費
             </p>
             <p>前 15 組早鳥優惠 US$39，每組現省 US$10</p>
-            <a
-              target="_blank"
-              rel="noopener"
-              href="https://aromatic-horn-b46.notion.site/1b08b337728a831eb99b018dd0ee0535?pvs=105"
-              style={{
-                display: "inline-block",
-                textDecoration: "none",
-                border: "1.5px solid #52638E",
-                borderRadius: "99px",
-                padding: "12px 32px",
-                fontWeight: "700",
-                letterSpacing: ".08em",
-                background: "#D4E6FC",
-                color: "#52638E",
-              }}
-            >
-              訂購美國版
-            </a>{" "}
+            <div id="signup" className="actions">
+              <a
+                href="https://aromatic-horn-b46.notion.site/1b08b337728a831eb99b018dd0ee0535?pvs=105"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="button sky"
+              >
+                訂購美國版
+              </a>
+              <a href={LINE_URL} target="_blank" rel="noopener noreferrer" className="button light">
+                先用 LINE 問老師
+              </a>
+            </div>
           </div>
         </section>
         <section style={{ background: "#fff" }}>
@@ -550,6 +548,16 @@ export default function BuyUSPage() {
             <p>感謝每一位家長尊重原創教材，也謝謝您支持讀力閱讀持續為孩子們設計更多優質的閱讀內容。</p>
           </div>
         </section>
+        <ActionBar
+          watch={["signup"]}
+          actions={[
+            {
+              href: "https://aromatic-horn-b46.notion.site/1b08b337728a831eb99b018dd0ee0535?pvs=105",
+              label: "訂購美國版",
+            },
+            { href: LINE_URL, label: "用 LINE 問老師", light: true },
+          ]}
+        />
       </main>
     </SiteShell>
   );

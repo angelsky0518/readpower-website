@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ActionBar from "@/components/ActionBar";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "神經可塑性教材預購｜讀力閱讀",
   description: "神經可塑性教材的內容、售價、訂購流程與預購表單。",
+  openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
 const TAIWAN_FORM = "https://aromatic-horn-b46.notion.site/e998b337728a827b9b6481925e0abd99?pvs=105";
@@ -131,7 +133,7 @@ export default function PreorderPage() {
 
         <section className="wrap">
           <h2>填寫預購表單</h2>
-          <div className="pair forms">
+          <div id="forms" className="pair forms">
             <div>
               <a className="form-button dark" href={TAIWAN_FORM} target="_blank" rel="noopener noreferrer">
                 <TaiwanFlag />
@@ -163,6 +165,7 @@ export default function PreorderPage() {
             已購買家長登入
           </Link>
         </section>
+        <ActionBar watch={["forms"]} actions={[{ href: "#forms", label: "前往填寫預購表單" }]} />
       </main>
     </SiteShell>
   );
