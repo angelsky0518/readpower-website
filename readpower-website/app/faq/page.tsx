@@ -58,10 +58,10 @@ export default function FaqPage() {
               <p>會，兩個版本的出貨時間相同。</p>
             </details>
             <details>
-              <summary>可以退貨嗎？</summary>
+              <summary>收到的教材有問題怎麼辦？</summary>
               <p>
-                收到教材後 7 天內可以退貨，教材要保持完整、沒有書寫。{" "}
-                <Link href="/policy#return">看退貨說明</Link>
+                請拍照傳給老師，老師會免費補寄或更換。退換貨的詳細規定，請看{" "}
+                <Link href="/policy#return">退換貨說明</Link>。
               </p>
             </details>
             <details>

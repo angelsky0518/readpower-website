@@ -34,7 +34,7 @@ export default function SiteShell({ active, children }: { active?: string; child
         {" ｜ "}
         <a href="mailto:readpower.edu@gmail.com">readpower.edu@gmail.com</a>
         <br />
-        <Link href="/policy">退貨與個資說明</Link>
+        <Link href="/policy">退換貨與個資說明</Link>
       </footer>
     </>
   );

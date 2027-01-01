@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function OrderPolicy() {
   return (
     <p className="order-policy">
-      訂購前請先看<Link href="/policy">退貨與個資說明</Link>。
+      訂購前請先看<Link href="/policy">退換貨與個資說明</Link>。
     </p>
   );
 }

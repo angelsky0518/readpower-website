@@ -3,8 +3,8 @@ import { LINE_URL } from "@/lib/links";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "退貨與個資說明｜讀力閱讀",
-  description: "教材的退貨、換貨方式，以及讀力閱讀怎麼使用您填寫的資料。",
+  title: "退換貨與個資說明｜讀力閱讀",
+  description: "教材的退換貨方式，以及讀力閱讀怎麼使用您填寫的資料。",
 };
 
 const Contact = () => (
@@ -22,35 +22,36 @@ export default function PolicyPage() {
     <SiteShell>
       <main className="page">
         <div className="content policy">
-          <h1 className="title">退貨與個資說明</h1>
+          <h1 className="title">退換貨與個資說明</h1>
           <p>這一頁適用於教材訂購，台灣版和美國版都一樣。實體課程的請假和退費，請看各上課地點的課程說明。</p>
 
           <h2 className="open-title" id="return">
-            退貨說明
+            退換貨說明
           </h2>
-          <ul>
-            <li>依消費者保護法，收到教材後 7 天內可以退貨，退貨運費由讀力閱讀負擔。</li>
-            <li>可以拆開包裝、翻閱內容，確認是否適合孩子。</li>
-            <li>退回的教材和家長指南要完整，不能有書寫、摺損或缺頁。如果有，會依減少的價值扣除退款金額。</li>
-            <li>教材和影片受著作權保護，請不要影印、掃描、拍照留存或轉傳。</li>
-          </ul>
-
-          <h3>怎麼退貨</h3>
-          <ol>
-            <li>
-              在 7 天內，用
-              <Contact />
-              告訴老師要退貨，並提供訂購人姓名。
-            </li>
-            <li>
-              台灣版請在賣貨便的訂單按「申請退貨」，老師同意後，到 7-ELEVEN 寄回。美國版由老師告訴您怎麼寄回。
-            </li>
-            <li>老師收到並檢查教材後，在 15 天內退款。台灣版用銀行轉帳，美國版用 PayPal 退款。</li>
-            <li>申請退貨後，搭配教材的影片帳號會停用。</li>
-          </ol>
+          <p>
+            訂購前，請先看過教材介紹和講義內頁，確認版本適合孩子。不確定選哪個版本，可以先用
+            <a href={LINE_URL} target="_blank" rel="noopener noreferrer">
+              官方 LINE
+            </a>
+            問老師。
+          </p>
 
           <h3>收到的教材有問題</h3>
           <p>如果有缺頁、印刷不清楚、破損或寄錯版本，請拍照傳給老師，老師會免費補寄或更換。</p>
+
+          <h3>退貨</h3>
+          <ul>
+            <li>
+              退貨依消費者保護法辦理。請在收到教材後 7 天內，用
+              <Contact />
+              告訴老師，並提供訂購人姓名，不需要說明理由。
+            </li>
+            <li>請先和老師聯絡，不要直接寄回。老師會告訴您怎麼寄，寄回的運費由讀力閱讀負擔。</li>
+            <li>退回的教材和家長指南要完整，不能有書寫、摺損或缺頁。如果有，會依減少的價值扣除退款金額。</li>
+            <li>老師收到並檢查教材後，在 15 天內退款，退款方式由老師和您確認。</li>
+            <li>申請退貨後，搭配教材的影片帳號會停用。</li>
+            <li>教材和影片受著作權保護，請不要影印、掃描、拍照留存或轉傳。</li>
+          </ul>
 
           <h2 className="open-title" id="privacy">
             個資說明
