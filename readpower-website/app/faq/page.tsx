@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CourseFaq from "@/components/CourseFaq";
 import { LINE_URL } from "@/lib/links";
+import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -50,6 +51,17 @@ export default function FaqPage() {
               <p>
                 在美國當地印刷、包裝，由 USPS 寄送，價格已包含美國境內運費。首批 2027 年 1 月 15
                 日開始出貨，之後的訂單在確認付款後 7 天內出貨。
+              </p>
+            </details>
+            <details>
+              <summary>初級版和進階版會一起出貨嗎？</summary>
+              <p>會，兩個版本的出貨時間相同。</p>
+            </details>
+            <details>
+              <summary>可以退貨嗎？</summary>
+              <p>
+                可以。收到教材後 7 天內都能退貨，退貨運費由讀力閱讀負擔。
+                <Link href="/policy#return">看退貨說明</Link>
               </p>
             </details>
             <details>

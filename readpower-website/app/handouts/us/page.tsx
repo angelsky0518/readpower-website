@@ -3,6 +3,7 @@ import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
 import { LINE_URL } from "@/lib/links";
 import { UsFlag } from "@/components/Flags";
+import OrderPolicy from "@/components/OrderPolicy";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -160,6 +161,7 @@ export default function BuyUSPage() {
                 先用 LINE 問老師
               </a>
             </p>
+            <OrderPolicy />
           </div>
         </section>
         <section style={{ background: "#fff" }}>
@@ -386,7 +388,8 @@ export default function BuyUSPage() {
             </h3>
             <ul style={{ margin: "0", paddingLeft: "20px" }}>
               <li>美國當地印刷、包裝，由 USPS 寄送。</li>
-              <li>首批 2027 年 1 月 15 日開始出貨，之後的訂單於確認付款後 7 天內出貨。</li>
+              <li>首批 2027 年 1 月 15 日開始出貨，初級版和進階版時間相同。</li>
+              <li>之後的訂單於確認付款後 7 天內出貨。</li>
               <li>7 天內出貨並非 7 天內送達，實際配送時間依 USPS 物流狀況為準。</li>
             </ul>
             <h3

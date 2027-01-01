@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
 import { TaiwanFlag } from "@/components/Flags";
+import OrderPolicy from "@/components/OrderPolicy";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -26,7 +27,7 @@ const versions = [
 
 const steps = [
   ["填寫訂購表單", "不需先付款。"],
-  ["老師以 Email 寄出賣貨便下單連結", "預計 2027 年 1 月中旬起，依填表順序寄送。"],
+  ["老師以 Email 寄出賣貨便下單連結", "預計 2027 年 1 月中旬起，依填表順序寄送，初級版和進階版時間相同。"],
   ["收到 Email 後，請於 48 小時內完成下單，訂單才算成立", ""],
   ["到 7-ELEVEN 取貨付款", ""],
   ["老師確認付款後開通帳號", "登入官網即可觀看影片。"],
@@ -119,6 +120,7 @@ export default function PreorderPage() {
           <p className="small">
             請確認 Email 填寫正確，下單連結會寄到這個信箱。若沒收到，請先查看垃圾郵件匣。
           </p>
+          <OrderPolicy />
         </section>
 
         <section className="owners">
