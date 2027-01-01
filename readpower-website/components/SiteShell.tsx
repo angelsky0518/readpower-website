@@ -3,7 +3,7 @@ import Link from "next/link";
 const menu = [
   ["/", "首頁"],
   ["/courses", "實體課程"],
-  ["/handouts", "講義訂閱"],
+  ["/handouts", "教材訂購"],
 ];
 
 /** 每一頁共用的頁首、選單和頁尾。active 是目前所在的選單項目。 */

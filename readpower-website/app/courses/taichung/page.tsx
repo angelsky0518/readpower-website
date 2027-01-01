@@ -760,7 +760,8 @@ export default function TaichungPage() {
                   borderRadius: "99px",
                   padding: "12px 32px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#fff",
                   color: "#52638E",
                 }}
@@ -780,7 +781,8 @@ export default function TaichungPage() {
                   borderRadius: "99px",
                   padding: "12px 32px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#fff",
                   color: "#52638E",
                 }}

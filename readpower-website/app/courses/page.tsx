@@ -99,7 +99,8 @@ export default function CoursesPage() {
                     borderRadius: "99px",
                     padding: "12px 32px",
                     fontWeight: "700",
-                    letterSpacing: ".08em",
+                    letterSpacing: ".04em",
+                    whiteSpace: "nowrap",
                     background: "#52638E",
                     color: "#fff",
                   }}
@@ -162,7 +163,8 @@ export default function CoursesPage() {
                     borderRadius: "99px",
                     padding: "12px 32px",
                     fontWeight: "700",
-                    letterSpacing: ".08em",
+                    letterSpacing: ".04em",
+                    whiteSpace: "nowrap",
                     background: "#D4E6FC",
                     color: "#52638E",
                   }}

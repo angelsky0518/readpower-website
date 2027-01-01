@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "講義訂閱｜讀力閱讀",
+  title: "教材訂購｜讀力閱讀",
   description: "讓家長在家也能引導孩子閱讀的講義，現在可以預購神經可塑性。",
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
@@ -33,7 +33,7 @@ export default function HandoutsPage() {
                 background: "#FBE7A1",
               }}
             >
-              講義訂閱
+              教材訂購
             </h1>
             <p style={{ fontSize: "18px" }}>
               把實體課程用過的講義，加上 Reese 老師的親身體驗和上課常遇到的問題，
@@ -173,10 +173,10 @@ export default function HandoutsPage() {
                         borderRadius: "99px",
                         padding: "12px 18px",
                         fontWeight: "700",
-                        letterSpacing: ".08em",
+                        letterSpacing: ".04em",
+                        whiteSpace: "nowrap",
                         background: "#52638E",
                         color: "#fff",
-                        whiteSpace: "nowrap",
                       }}
                     >
                       台灣版
@@ -264,10 +264,10 @@ export default function HandoutsPage() {
                         borderRadius: "99px",
                         padding: "12px 18px",
                         fontWeight: "700",
-                        letterSpacing: ".08em",
+                        letterSpacing: ".04em",
+                        whiteSpace: "nowrap",
                         background: "#52638E",
                         color: "#fff",
-                        whiteSpace: "nowrap",
                       }}
                     >
                       美國版
@@ -405,7 +405,8 @@ export default function HandoutsPage() {
                 borderRadius: "99px",
                 padding: "12px 32px",
                 fontWeight: "700",
-                letterSpacing: ".08em",
+                letterSpacing: ".04em",
+                whiteSpace: "nowrap",
                 background: "#fff",
                 color: "#52638E",
               }}

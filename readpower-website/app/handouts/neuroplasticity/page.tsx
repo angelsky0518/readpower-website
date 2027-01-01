@@ -31,7 +31,7 @@ export default function PreorderPage() {
           >
             <p style={{ marginTop: "0" }}>
               <Link href="/handouts" style={{ color: "#52638E" }}>
-                回講義訂閱
+                回教材訂購
               </Link>
             </p>
             <div
@@ -43,7 +43,7 @@ export default function PreorderPage() {
               }}
             >
               <div>
-                <p style={{ margin: "0 0 8px", fontWeight: "700" }}>講義預購</p>
+                <p style={{ margin: "0 0 8px", fontWeight: "700" }}>教材訂購</p>
                 <h1
                   style={{
                     display: "table",
@@ -120,10 +120,10 @@ export default function PreorderPage() {
                         borderRadius: "99px",
                         padding: "12px 18px",
                         fontWeight: "700",
-                        letterSpacing: ".08em",
+                        letterSpacing: ".04em",
+                        whiteSpace: "nowrap",
                         background: "#52638E",
                         color: "#fff",
-                        whiteSpace: "nowrap",
                       }}
                     >
                       台灣版
@@ -211,10 +211,10 @@ export default function PreorderPage() {
                         borderRadius: "99px",
                         padding: "12px 18px",
                         fontWeight: "700",
-                        letterSpacing: ".08em",
+                        letterSpacing: ".04em",
+                        whiteSpace: "nowrap",
                         background: "#D4E6FC",
                         color: "#52638E",
-                        whiteSpace: "nowrap",
                       }}
                     >
                       美國版
@@ -1450,7 +1450,8 @@ export default function PreorderPage() {
                     borderRadius: "99px",
                     padding: "12px 32px",
                     fontWeight: "700",
-                    letterSpacing: ".08em",
+                    letterSpacing: ".04em",
+                    whiteSpace: "nowrap",
                     background: "#52638E",
                     color: "#fff",
                   }}
@@ -1634,7 +1635,8 @@ export default function PreorderPage() {
                   borderRadius: "99px",
                   padding: "12px 32px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#fff",
                   color: "#52638E",
                 }}

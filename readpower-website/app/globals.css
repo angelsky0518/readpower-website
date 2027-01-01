@@ -12,6 +12,8 @@ body {
   line-height: 1.75;
 }
 .nowrap { white-space: nowrap; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #0a66d6; outline-offset: 2px; }
 
 .site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 20px; border-bottom: 2px solid #d4e6fc; }
@@ -23,7 +25,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .site-footer { background: #52638e; color: #fff; padding: 40px 20px; text-align: center; }
 .site-footer a { color: #fff; }
 
-.button { display: inline-block; box-sizing: border-box; border: 1.5px solid #52638e; border-radius: 99px; padding: 12px 24px; background: #52638e; color: #fff; font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+.button { display: inline-block; box-sizing: border-box; border: 1.5px solid #52638e; border-radius: 99px; padding: 12px 24px; background: #52638e; color: #fff; font: inherit; font-weight: 700; text-align: center; text-decoration: none; white-space: nowrap; cursor: pointer; }
 .button.light { background: #fff; color: #52638e; }
 .button:disabled { opacity: 0.6; cursor: default; }
 
@@ -46,7 +48,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .cover b { position: absolute; left: 7%; right: 7%; bottom: 7%; padding: 12px; border-radius: 16px; background: #fff; text-align: center; }
 
-/* 講義預購 */
+/* 教材預購 */
 .wrap { box-sizing: border-box; max-width: 768px; margin: 0 auto; padding: 56px 20px 0; }
 .preorder { color: #3a4768; }
 .preorder h1, .preorder h2, .preorder h3, .price b { color: #52638e; }

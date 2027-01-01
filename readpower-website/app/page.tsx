@@ -40,9 +40,11 @@ export default function HomePage() {
                   textDecoration: "none",
                   border: "1.5px solid #52638E",
                   borderRadius: "99px",
-                  padding: "12px 32px",
+                  padding: "12px 12px",
+                  fontSize: "18px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#52638E",
                   color: "#fff",
                   boxSizing: "border-box",
@@ -59,9 +61,11 @@ export default function HomePage() {
                   textDecoration: "none",
                   border: "1.5px solid #52638E",
                   borderRadius: "99px",
-                  padding: "12px 32px",
+                  padding: "12px 12px",
+                  fontSize: "18px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#D4E6FC",
                   color: "#52638E",
                   boxSizing: "border-box",
@@ -78,9 +82,11 @@ export default function HomePage() {
                   textDecoration: "none",
                   border: "1.5px solid #F7B06A",
                   borderRadius: "99px",
-                  padding: "12px 32px",
+                  padding: "12px 12px",
+                  fontSize: "18px",
                   fontWeight: "700",
-                  letterSpacing: ".08em",
+                  letterSpacing: ".04em",
+                  whiteSpace: "nowrap",
                   background: "#F7B06A",
                   color: "#3A4768",
                   boxSizing: "border-box",
@@ -88,7 +94,7 @@ export default function HomePage() {
                   textAlign: "center",
                 }}
               >
-                神經可塑性預購講義
+                神經可塑性教材訂購
               </Link>
             </div>
           </div>
