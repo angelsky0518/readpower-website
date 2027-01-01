@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Feedback from "@/components/Feedback";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -1164,6 +1165,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <Feedback />
     </SiteShell>
   );
 }
