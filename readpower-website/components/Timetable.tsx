@@ -20,7 +20,7 @@ export default function Timetable({ classes }: { classes: ClassSlot[] }) {
                 週{slot.day} {slot.time}
               </b>
               <span>
-                {hearts[slot.level]} {slot.level}班（{grades[slot.level]}）
+                {hearts[slot.level]} {slot.level}班<span className="nowrap">（{grades[slot.level]}）</span>
               </span>
             </li>
           ))}

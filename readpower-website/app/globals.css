@@ -96,6 +96,7 @@ body:has(.action-bar) .site-footer { padding-bottom: 120px; }
 .open-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .open-list li { border: 2px solid currentColor; border-radius: 16px; padding: 12px 16px; }
 .open-list b { display: block; font-size: 20px; }
+.open-list .nowrap { display: inline-block; margin-left: -0.3em; }
 .table-scroll { overflow-x: auto; }
 .timetable { width: 100%; border-collapse: collapse; font-size: 15px; }
 .timetable th, .timetable td { border: 2px solid #b7cae3; padding: 10px 12px; text-align: left; vertical-align: top; }
