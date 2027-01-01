@@ -1,4 +1,4 @@
-/** 首頁的家長回饋。截圖已遮住姓名和頭像，新增時也要先遮好。前三張直接顯示，其他收合。 */
+/** 首頁的家長回饋。截圖已遮住姓名和頭像，新增時也要先遮好。 */
 type Item = [title: string, alt: string, width: number, height: number];
 
 const items: Item[] = [
@@ -62,18 +62,10 @@ export default function Feedback() {
       <div className="content">
         <h2 className="title">家長怎麼說</h2>
         <div className="feedback-list">
-          {items.slice(0, 3).map((item, i) => (
+          {items.map((item, i) => (
             <Card key={item[0]} item={item} index={i} />
           ))}
         </div>
-        <details>
-          <summary>看更多家長訊息</summary>
-          <div className="feedback-list">
-            {items.slice(3).map((item, i) => (
-              <Card key={item[0]} item={item} index={i + 3} />
-            ))}
-          </div>
-        </details>
       </div>
     </section>
   );

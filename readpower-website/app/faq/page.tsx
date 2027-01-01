@@ -60,7 +60,7 @@ export default function FaqPage() {
             <details>
               <summary>可以退貨嗎？</summary>
               <p>
-                可以。收到教材後 7 天內都能退貨，退貨運費由讀力閱讀負擔。
+                收到教材後 7 天內可以退貨，教材要保持完整、沒有書寫。{" "}
                 <Link href="/policy#return">看退貨說明</Link>
               </p>
             </details>
