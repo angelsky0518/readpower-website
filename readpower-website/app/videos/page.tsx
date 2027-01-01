@@ -6,9 +6,9 @@ import { useRouter } from "next/navigation";
 import type { User } from "@supabase/supabase-js";
 import { supabase } from "@/lib/supabase";
 
-/** 家長姓名存在帳號資料裡，老師在 Supabase 的使用者清單（Display name）也看得到。 */
+/** 家長姓名由老師在 /teacher 開通帳號時填寫。 */
 const nameOf = (user: User) =>
-  String(user.user_metadata?.display_name || user.user_metadata?.full_name || "").trim();
+  String(user.app_metadata?.parent_name || user.user_metadata?.display_name || "");
 
 const videos = [
   [
@@ -26,10 +26,6 @@ const videos = [
 export default function VideosPage() {
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [name, setName] = useState("");
-  const [draft, setDraft] = useState("");
-  const [editing, setEditing] = useState(false);
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
   const router = useRouter();
 
@@ -66,23 +62,6 @@ export default function VideosPage() {
     return () => subscription.unsubscribe();
   }, [router]);
 
-  const saveName = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const value = draft.trim();
-    if (!value) return;
-    setSaving(true);
-    setError("");
-    try {
-      const { error } = await supabase.auth.updateUser({ data: { display_name: value, full_name: value } });
-      if (error) throw error;
-      setName(value);
-      setEditing(false);
-    } catch {
-      setError("姓名沒有存成功，請再試一次");
-    }
-    setSaving(false);
-  };
-
   const handleLogout = async () => {
     await supabase.auth.signOut();
     router.push("/login");
@@ -105,43 +84,10 @@ export default function VideosPage() {
             登出
           </button>
         </div>
-        {name && !editing ? (
+        {name && (
           <p className="hello">
-            <b>{name}，您好！</b>{" "}
-            <button
-              type="button"
-              className="text-button"
-              onClick={() => {
-                setDraft(name);
-                setEditing(true);
-              }}
-            >
-              修改姓名
-            </button>
+            <b>{name}，您好！</b>
           </p>
-        ) : (
-          <form className="name-form" onSubmit={saveName}>
-            <label>
-              請填寫家長姓名
-              <input
-                type="text"
-                autoComplete="name"
-                maxLength={40}
-                value={draft}
-                onChange={(e) => setDraft(e.target.value)}
-                placeholder="請輸入姓名"
-                required
-              />
-            </label>
-            <button type="submit" className="button" disabled={saving}>
-              {saving ? "儲存中…" : "儲存姓名"}
-            </button>
-            {error && (
-              <p role="alert" className="error">
-                {error}
-              </p>
-            )}
-          </form>
         )}
         <p>
           登入帳號：{userEmail}
