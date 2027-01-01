@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Header from "@/components/Header";
+import SiteShell from "@/components/SiteShell";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
@@ -40,77 +40,60 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-cream-100 to-softpink-50">
-      <Header />
-
-      <div className="max-w-md mx-auto px-4 py-16">
-        <div className="card p-8 shadow-lg">
-          <div className="text-center mb-8">
-            <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center">
-              <span className="text-3xl">📚</span>
-            </div>
-            <h1 className="text-2xl font-bold text-primary-800">家長登入</h1>
-            <p className="text-gray-500 text-sm mt-2">
-              請輸入老師提供給您的帳號與密碼
-            </p>
-          </div>
-
-          <form onSubmit={handleLogin} className="space-y-5">
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
-                帳號（Email）
-              </label>
+    <SiteShell>
+      <main className="page narrow">
+        <div className="panel">
+          <h1>家長登入</h1>
+          <p>
+            購買講義的家長，登入後可以看老師預錄的兩支影片。
+            <br />
+            請輸入老師提供給您的帳號與密碼
+          </p>
+          <form onSubmit={handleLogin}>
+            <label>
+              帳號（Email）
               <input
                 type="email"
+                autoComplete="username"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl border border-cream-300 focus:outline-none focus:ring-2 focus:ring-primary-400 bg-cream-50"
                 placeholder="請輸入帳號"
                 required
               />
-            </div>
-
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
-                密碼
-              </label>
+            </label>
+            <label>
+              密碼
               <input
                 type="password"
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl border border-cream-300 focus:outline-none focus:ring-2 focus:ring-primary-400 bg-cream-50"
                 placeholder="請輸入密碼"
                 required
               />
-            </div>
-
+            </label>
             {error && (
-              <div className="text-red-500 text-sm text-center bg-red-50 py-2 rounded-lg">
+              <p role="alert" className="error">
                 {error}
-              </div>
+              </p>
             )}
-
-            <button
-              type="submit"
-              disabled={loading}
-              className="w-full btn-primary disabled:opacity-60"
-            >
-              {loading ? "登入中..." : "登入觀看影片"}
+            <button type="submit" disabled={loading} className="button">
+              {loading ? "登入中…" : "登入觀看影片"}
             </button>
           </form>
-
-          <div className="mt-6 text-center text-sm text-gray-500">
-            <p>帳號密碼由老師手動開通後提供</p>
-            <p className="mt-1">如有問題請聯繫老師</p>
-          </div>
+          <p className="small">
+            帳號密碼由老師手動開通後提供
+            <br />
+            如有問題請
+            <a href="https://line.me/R/ti/p/@133exwni" target="_blank" rel="noopener noreferrer">
+              用 LINE 聯繫老師
+            </a>
+          </p>
         </div>
-
-        <div className="mt-6 text-center">
-          <Link href="/" className="text-primary-600 hover:underline text-sm">
-            ← 返回首頁
-          </Link>
-        </div>
-      </div>
-    </div>
+        <p className="center">
+          還沒有購買？<Link href="/handouts/neuroplasticity">先看講義介紹</Link>
+        </p>
+      </main>
+    </SiteShell>
   );
 }

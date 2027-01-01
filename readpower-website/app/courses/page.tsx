@@ -1,86 +1,178 @@
-import Header from "@/components/Header";
+import type { Metadata } from "next";
 import Link from "next/link";
+import SiteShell from "@/components/SiteShell";
+
+export const metadata: Metadata = {
+  title: "實體課程｜讀力閱讀",
+  description: "新竹正式課程與台中過年三日班，小班制閱讀思考課。",
+};
 
 export default function CoursesPage() {
   return (
-    <div className="min-h-screen bg-cream-50">
-      <Header />
-
-      <div className="max-w-4xl mx-auto px-4 py-12">
-        <h1 className="text-3xl font-bold text-primary-800 mb-2">實體課程</h1>
-        <p className="text-gray-600 mb-10">
-          小班制教學 · 1人即開班 · 最多4人
-        </p>
-
-        {/* 快速連結到原本 Notion */}
-        <div className="card p-6 mb-10 bg-primary-50 border-primary-100">
-          <h2 className="font-bold text-primary-800 mb-3">完整課程資訊</h2>
-          <p className="text-sm text-gray-600 mb-4">
-            最新課表、詳細規劃、收費方式與常見問題，請至原本官網查看：
-          </p>
-          <a
-            href="https://aromatic-horn-b46.notion.site/3448b337728a80879686f66707593bc8"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary inline-block text-sm"
+    <SiteShell active="/courses">
+      <main>
+        <section style={{ background: "#fff" }}>
+          <div
+            style={{
+              boxSizing: "border-box",
+              width: "100%",
+              maxWidth: "960px",
+              margin: "0 auto",
+              padding: "56px 20px",
+            }}
           >
-            前往完整官網（Notion）→
-          </a>
-        </div>
-
-        {/* 班別說明 */}
-        <div className="grid md:grid-cols-2 gap-6 mb-12">
-          <div className="card p-6">
-            <div className="text-orange-500 font-bold text-lg mb-2">初階班</div>
-            <p className="text-gray-600 text-sm mb-3">小一～小三</p>
-            <p className="text-2xl font-bold text-primary-700">$8,000 / 期</p>
-            <p className="text-sm text-gray-500 mt-1">10堂 · 每堂1.5小時</p>
-            <p className="text-sm text-gray-500">試上課 $800 / 堂</p>
-          </div>
-
-          <div className="card p-6">
-            <div className="text-blue-500 font-bold text-lg mb-2">進階班</div>
-            <p className="text-gray-600 text-sm mb-3">小四～小六</p>
-            <p className="text-2xl font-bold text-primary-700">$9,000 / 期</p>
-            <p className="text-sm text-gray-500 mt-1">10堂 · 每堂1.5小時</p>
-            <p className="text-sm text-gray-500">試上課 $900 / 堂</p>
-          </div>
-        </div>
-
-        {/* 六大能力 */}
-        <div className="card p-8 mb-10">
-          <h2 className="text-xl font-bold text-primary-800 mb-4 text-center">
-            六大閱讀核心能力
-          </h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
-            {[
-              "重點擷取",
-              "深度理解",
-              "歸納整合",
-              "推斷預測",
-              "邏輯表達",
-              "批判思考",
-            ].map((skill) => (
+            <h1
+              style={{
+                display: "table",
+                margin: "0 0 20px",
+                fontSize: "36px",
+                lineHeight: "1.5",
+                padding: "8px 24px",
+                borderRadius: "14px",
+                background: "#FBE7A1",
+              }}
+            >
+              實體課程
+            </h1>
+            <p>用古今中外的經典故事培養閱讀素養。小一到小六，依年級分班。請先選擇上課地點。</p>
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))",
+                gap: "24px",
+                marginTop: "24px",
+              }}
+            >
               <div
-                key={skill}
-                className="bg-cream-100 rounded-xl py-3 px-2 text-primary-700 font-medium"
+                style={{
+                  background: "#fff",
+                  border: "2px solid #D4E6FC",
+                  borderRadius: "24px",
+                  padding: "24px",
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                }}
               >
-                {skill}
+                <div
+                  style={{ borderRadius: "16px", overflow: "hidden", width: "100%", marginBottom: "20px" }}
+                >
+                  <img
+                    src="/images/c-17.jpg"
+                    alt="新竹正式課程"
+                    loading="lazy"
+                    style={{ display: "block", width: "100%", aspectRatio: "3/2", objectFit: "cover" }}
+                  />
+                </div>
+                <h3
+                  style={{
+                    display: "table",
+                    margin: "0 0 12px",
+                    fontSize: "20px",
+                    lineHeight: "1.5",
+                    padding: "4px 16px",
+                    borderRadius: "10px",
+                    background: "#F6C9D5",
+                  }}
+                >
+                  新竹正式課程
+                </h3>
+                <div style={{ flex: "1", marginBottom: "20px" }}>
+                  <ul style={{ margin: "0", paddingLeft: "20px" }}>
+                    <li>每週固定時段上課，一期 10 堂</li>
+                    <li>1 人即開班，最多 4 人</li>
+                    <li>
+                      <b style={{ color: "#C25700" }}>🧡 初級班 $8,000／期</b>
+                      <br />
+                      <b style={{ color: "#0A66D6" }}>💙 進階班 $9,000／期</b>
+                    </li>
+                    <li>新竹市東區關東路 310 號</li>
+                  </ul>
+                </div>
+                <Link
+                  href="/courses/hsinchu"
+                  style={{
+                    display: "inline-block",
+                    textDecoration: "none",
+                    border: "1.5px solid #52638E",
+                    borderRadius: "99px",
+                    padding: "12px 32px",
+                    fontWeight: "700",
+                    letterSpacing: ".08em",
+                    background: "#52638E",
+                    color: "#fff",
+                  }}
+                >
+                  看新竹課程
+                </Link>
               </div>
-            ))}
+              <div
+                style={{
+                  background: "#fff",
+                  border: "2px solid #D4E6FC",
+                  borderRadius: "24px",
+                  padding: "24px",
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                }}
+              >
+                <div
+                  style={{ borderRadius: "16px", overflow: "hidden", width: "100%", marginBottom: "20px" }}
+                >
+                  <img
+                    src="/images/c-18.jpg"
+                    alt="台中過年三日班"
+                    loading="lazy"
+                    style={{ display: "block", width: "100%", aspectRatio: "3/2", objectFit: "cover" }}
+                  />
+                </div>
+                <h3
+                  style={{
+                    display: "table",
+                    margin: "0 0 12px",
+                    fontSize: "20px",
+                    lineHeight: "1.5",
+                    padding: "4px 16px",
+                    borderRadius: "10px",
+                    background: "#F6C9D5",
+                  }}
+                >
+                  台中過年三日班
+                </h3>
+                <div style={{ flex: "1", marginBottom: "20px" }}>
+                  <ul style={{ margin: "0", paddingLeft: "20px" }}>
+                    <li>2027 年 2 月，連續三天，每天 2 小時</li>
+                    <li>3 人開班，最多 5 人</li>
+                    <li>
+                      <b style={{ color: "#C25700" }}>🧡 初級班 $3,000</b>
+                      <br />
+                      <b style={{ color: "#0A66D6" }}>💙 進階班 $3,600</b>
+                    </li>
+                    <li>台中市西區精誠七街 4 號 1 樓</li>
+                  </ul>
+                </div>
+                <Link
+                  href="/courses/taichung"
+                  style={{
+                    display: "inline-block",
+                    textDecoration: "none",
+                    border: "1.5px solid #52638E",
+                    borderRadius: "99px",
+                    padding: "12px 32px",
+                    fontWeight: "700",
+                    letterSpacing: ".08em",
+                    background: "#D4E6FC",
+                    color: "#52638E",
+                  }}
+                >
+                  看台中過年班
+                </Link>
+              </div>
+            </div>
           </div>
-        </div>
-
-        {/* 報名入口 */}
-        <div className="text-center">
-          <p className="text-gray-600 mb-4">
-            想報名或了解更多？請透過原本的報名表單聯繫老師
-          </p>
-          <Link href="/" className="text-primary-600 hover:underline text-sm">
-            ← 返回首頁
-          </Link>
-        </div>
-      </div>
-    </div>
+        </section>
+      </main>
+    </SiteShell>
   );
 }

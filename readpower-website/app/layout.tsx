@@ -2,20 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "讀力閱讀 | ReadPower",
-  description: "讀力閱讀 - 培養孩子獨立思考與閱讀能力的溫暖空間",
+  title: "讀力閱讀｜國小閱讀素養",
+  description: "用古今中外的經典故事，訓練孩子的六大閱讀核心能力。",
+  icons: { icon: "/images/logo.png" },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-TW">
-      <body className="min-h-screen bg-cream-50 text-gray-800">
-        {children}
-      </body>
+    <html lang="zh-Hant-TW">
+      <body>{children}</body>
     </html>
   );
 }
