@@ -64,8 +64,11 @@ export default function LoginPage() {
             <label>
               密碼
               <input
-                type="password"
+                type="text"
                 autoComplete="current-password"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck={false}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="請輸入密碼"
