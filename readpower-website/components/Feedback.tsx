@@ -60,14 +60,14 @@ export default function Feedback() {
   return (
     <section className="feedback">
       <div className="content">
-        <h2 className="title">家長回饋</h2>
+        <h2 className="title">家長怎麼說</h2>
         <div className="feedback-list">
           {items.slice(0, 3).map((item, i) => (
             <Card key={item[0]} item={item} index={i} />
           ))}
         </div>
         <details>
-          <summary>看更多家長回饋</summary>
+          <summary>看更多家長訊息</summary>
           <div className="feedback-list">
             {items.slice(3).map((item, i) => (
               <Card key={item[0]} item={item} index={i + 3} />
