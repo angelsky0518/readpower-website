@@ -155,3 +155,12 @@ h1.title { font-size: 36px; }
 .sample-soon { display: flex; align-items: center; justify-content: center; aspect-ratio: 842 / 595; box-sizing: border-box; border: 2px dashed #b7cae3; border-radius: 12px; font-weight: 700; }
 .forms .form-button { max-width: 420px; }
 .forms p { text-align: left; }
+
+/* 訂購流程提醒 */
+.notice { box-sizing: border-box; max-width: 560px; margin: 0 0 20px; padding: 16px 20px; border: 2px solid #c62828; border-radius: 16px; background: #fff; color: #c62828; font-size: 17px; font-weight: 700; }
+.notice > b { display: block; font-size: 19px; }
+.notice p { margin: 6px 0 0; }
+.notice ol { margin: 6px 0 0; padding-left: 24px; }
+.page .notice a, .notice a { color: #c62828; }
+/* 按下方按鈕跳過來時，紅色提醒也要看得到 */
+#forms, #signup { scroll-margin-top: 340px; }

@@ -112,6 +112,35 @@ export default function BuyUSPage() {
               <b style={{ fontSize: "36px" }}>US$49</b>／組，境內免運費
             </p>
             <p>前 15 組早鳥優惠 US$39，每組現省 US$10</p>
+            <div className="notice">
+              <b>重要：填完表單還沒有完成訂購</b>
+              <ol>
+                <li>填寫訂購表單。</li>
+                <li>
+                  到{" "}
+                  <a
+                    href="https://www.paypal.com/ncp/payment/TSNLRRRU2QSVG"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    PayPal 付款
+                  </a>
+                  。
+                </li>
+                <li>
+                  把付款完成的截圖，用{" "}
+                  <a
+                    href="https://www.facebook.com/share/1CyN2M722t/?mibextid=wwXIfr"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Facebook Messenger
+                  </a>{" "}
+                  傳給老師。
+                </li>
+              </ol>
+              <p>老師收到付款截圖並確認後，才會出貨。</p>
+            </div>
             <div id="signup" className="forms">
               <a
                 className="form-button dark"
@@ -121,7 +150,7 @@ export default function BuyUSPage() {
               >
                 <UsFlag />
                 <span>
-                  美國預購：<span>填寫預購表單</span>
+                  美國訂購：<span>填寫訂購表單</span>
                 </span>
               </a>
             </div>
@@ -450,7 +479,7 @@ export default function BuyUSPage() {
               <div>
                 <b>家長登入看影片</b>
                 <br />
-                從網站最上面的選單，按「家長登入看影片」進入。影片已包含在售價內。
+                從網站最上面的選單，按「登入看影片」進入。影片已包含在售價內。
               </div>
             </div>
             <p>
@@ -559,8 +588,8 @@ export default function BuyUSPage() {
           watch={["signup"]}
           actions={[
             {
-              href: "https://aromatic-horn-b46.notion.site/1b08b337728a831eb99b018dd0ee0535?pvs=105",
-              label: "填寫美國預購表單",
+              href: "#signup",
+              label: "前往填寫訂購表單",
             },
             { href: LINE_URL, label: "用 LINE 問老師", light: true },
           ]}

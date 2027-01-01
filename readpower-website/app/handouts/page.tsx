@@ -4,7 +4,7 @@ import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
   title: "教材訂購｜讀力閱讀",
-  description: "讓家長在家也能引導孩子閱讀的講義，現在可以預購神經可塑性。",
+  description: "讓家長在家也能引導孩子閱讀的講義，現在可以訂購神經可塑性。",
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
@@ -62,7 +62,7 @@ export default function HandoutsPage() {
                 background: "#FBE7A1",
               }}
             >
-              現在可以預購
+              現在可以訂購
             </h2>
             <div
               style={{
@@ -92,7 +92,7 @@ export default function HandoutsPage() {
                     fontSize: "14px",
                   }}
                 >
-                  預購中
+                  開放訂購
                 </b>
                 <h3
                   style={{
@@ -179,7 +179,7 @@ export default function HandoutsPage() {
                         color: "#fff",
                       }}
                     >
-                      台灣版
+                      台灣版訂購
                     </Link>
                   </div>
                   <div
@@ -270,7 +270,7 @@ export default function HandoutsPage() {
                         color: "#fff",
                       }}
                     >
-                      美國版
+                      美國版訂購
                     </Link>
                   </div>
                 </div>

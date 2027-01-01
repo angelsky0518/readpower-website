@@ -27,7 +27,7 @@ export default function FaqPage() {
             <details>
               <summary>台灣版怎麼訂購和付款？</summary>
               <p>
-                先填寫預購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到後請在 48
+                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到後請在 48
                 小時內完成下單，再到 7-ELEVEN 取貨付款。
               </p>
             </details>
@@ -36,6 +36,13 @@ export default function FaqPage() {
               <p>
                 下單連結預計 2027 年 1 月中旬起，依填表順序寄送。請先查看垃圾郵件匣，還是找不到的話，可以用
                 LINE 問老師。
+              </p>
+            </details>
+            <details>
+              <summary>美國版怎麼訂購和付款？</summary>
+              <p>
+                先填寫訂購表單，再到 PayPal 付款，最後把付款完成的截圖用 Facebook Messenger
+                傳給老師。老師確認後才會出貨。
               </p>
             </details>
             <details>

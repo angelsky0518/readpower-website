@@ -5,8 +5,8 @@ import { TaiwanFlag } from "@/components/Flags";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "神經可塑性教材預購 台灣版｜讀力閱讀",
-  description: "神經可塑性教材的內容、售價、訂購流程與預購表單。",
+  title: "神經可塑性教材訂購 台灣版｜讀力閱讀",
+  description: "神經可塑性教材的內容、售價、訂購流程與訂購表單。",
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
@@ -25,7 +25,7 @@ const versions = [
 ];
 
 const steps = [
-  ["填寫預購表單", "不需先付款。"],
+  ["填寫訂購表單", "不需先付款。"],
   ["老師以 Email 寄出賣貨便下單連結", "預計 2027 年 1 月中旬起，依填表順序寄送。"],
   ["收到 Email 後，請於 48 小時內完成下單，訂單才算成立", ""],
   ["到 7-ELEVEN 取貨付款", ""],
@@ -39,7 +39,7 @@ export default function PreorderPage() {
         <section className="intro">
           <div className="wrap">
             <h1>
-              神經可塑性教材預購 <span className="nowrap">台灣版</span>
+              神經可塑性教材訂購 <span className="nowrap">台灣版</span>
             </h1>
             <p className="lead">大腦的使用說明書</p>
             <p>專為國小一到六年級設計的繁體中文閱讀教材。跟著小兔子福吉和貓頭鷹博士，一起探索大腦的祕密！</p>
@@ -102,12 +102,16 @@ export default function PreorderPage() {
         </section>
 
         <section className="wrap">
-          <h2>填寫預購表單</h2>
+          <h2>填寫訂購表單</h2>
+          <div className="notice">
+            <b>重要：填完表單還沒有完成購買</b>
+            <p>表單填寫完後，老師會用 Email 傳賣貨便的連結給您。收到連結後，才能到賣貨便購買。</p>
+          </div>
           <div id="forms" className="forms">
             <a className="form-button dark" href={TAIWAN_FORM} target="_blank" rel="noopener noreferrer">
               <TaiwanFlag />
               <span>
-                台灣預購：<span>填寫預購表單</span>
+                台灣訂購：<span>填寫訂購表單</span>
               </span>
             </a>
             <p>NT$599，免運費</p>
@@ -124,7 +128,7 @@ export default function PreorderPage() {
             已購買家長登入
           </Link>
         </section>
-        <ActionBar watch={["forms"]} actions={[{ href: "#forms", label: "前往填寫預購表單" }]} />
+        <ActionBar watch={["forms"]} actions={[{ href: "#forms", label: "前往填寫訂購表單" }]} />
       </main>
     </SiteShell>
   );

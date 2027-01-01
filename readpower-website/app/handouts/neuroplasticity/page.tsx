@@ -127,7 +127,7 @@ export default function PreorderPage() {
                         color: "#fff",
                       }}
                     >
-                      台灣版
+                      台灣版訂購
                     </Link>
                   </div>
                   <div
@@ -218,7 +218,7 @@ export default function PreorderPage() {
                         color: "#52638E",
                       }}
                     >
-                      美國版
+                      美國版訂購
                     </Link>
                   </div>
                 </div>
@@ -1620,7 +1620,7 @@ export default function PreorderPage() {
             </h2>
             <div id="buy-again" className="actions">
               <Link href="/preorder" className="button">
-                台灣版預購
+                台灣版訂購
               </Link>
               <Link href="/handouts/us" className="button sky">
                 美國版訂購
@@ -1631,7 +1631,7 @@ export default function PreorderPage() {
         <ActionBar
           watch={["buy", "buy-again"]}
           actions={[
-            { href: "/preorder", label: "台灣版預購" },
+            { href: "/preorder", label: "台灣版訂購" },
             { href: "/handouts/us", label: "美國版訂購", light: true },
           ]}
         />
