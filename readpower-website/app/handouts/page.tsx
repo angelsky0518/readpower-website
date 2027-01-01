@@ -161,7 +161,7 @@ export default function HandoutsPage() {
                     <div style={{ flex: "1", marginBottom: "12px" }}>
                       <b style={{ fontSize: "24px" }}>NT$599</b>
                       <br />
-                      運費另計
+                      免運費
                     </div>
                     <Link
                       href="/preorder"

@@ -110,7 +110,7 @@ export default function PreorderPage() {
           <h2>台灣售價</h2>
           <div className="price">
             <b>NT$599</b>
-            運費另計，7-ELEVEN 取貨付款。
+            免運費，7-ELEVEN 取貨付款。
           </div>
         </section>
 
@@ -139,7 +139,7 @@ export default function PreorderPage() {
                   台灣預購：<span>填寫預購表單</span>
                 </span>
               </a>
-              <p>NT$599，運費另計</p>
+              <p>NT$599，免運費</p>
             </div>
             <div>
               <a className="form-button" href={US_FORM} target="_blank" rel="noopener noreferrer">
