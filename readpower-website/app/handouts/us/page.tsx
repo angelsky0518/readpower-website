@@ -112,7 +112,7 @@ export default function BuyUSPage() {
             <p style={{ margin: "0" }}>
               <b style={{ fontSize: "36px" }}>US$49</b>／組，境內免運費
             </p>
-            <p>前 15 筆訂單享早鳥優惠，每組 US$39，現省 US$10</p>
+            <p>前 15 筆訂單早鳥優惠：每組 US$39，現省 US$10</p>
             <div className="notice">
               <b>重要：填完表單還沒有完成訂購</b>
               <ol>
@@ -140,6 +140,9 @@ export default function BuyUSPage() {
                   都可以。
                 </li>
                 <li>老師確認付款後，安排出貨並開通影片帳號。</li>
+                <li>
+                  2027 年 1 月中旬開始出貨，之後的訂單在確認付款後 7 天內出貨，由 USPS 寄送。（僅限美國地區）
+                </li>
               </ol>
             </div>
             <div id="signup" className="forms">
@@ -402,7 +405,7 @@ export default function BuyUSPage() {
             </h3>
             <ul style={{ margin: "0", paddingLeft: "20px" }}>
               <li>美國當地印刷、包裝，由 USPS 寄送。</li>
-              <li>首批 2027 年 1 月 15 日開始出貨，初級版和進階版時間相同。</li>
+              <li>首批 2027 年 1 月中旬開始出貨，初級版和進階版時間相同。</li>
               <li>之後的訂單於確認付款後 7 天內出貨。</li>
               <li>7 天內出貨並非 7 天內送達，實際配送時間依 USPS 物流狀況為準。</li>
             </ul>

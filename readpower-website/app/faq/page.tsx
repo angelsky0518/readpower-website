@@ -28,8 +28,7 @@ export default function FaqPage() {
             <details>
               <summary>台灣版怎麼訂購和付款？</summary>
               <p>
-                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到後請在 48
-                小時內完成下單，再到 7-ELEVEN 取貨付款。
+                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到連結並完成下單後，訂單才算成立，再到 7-ELEVEN 取貨付款。
               </p>
             </details>
             <details>
@@ -49,8 +48,8 @@ export default function FaqPage() {
             <details>
               <summary>美國版怎麼寄送？</summary>
               <p>
-                在美國當地印刷、包裝，由 USPS 寄送，價格已包含美國境內運費。首批 2027 年 1 月 15
-                日開始出貨，之後的訂單在確認付款後 7 天內出貨。
+                在美國當地印刷、包裝，由 USPS 寄送，價格已包含美國境內運費。首批 2027 年 1
+                月中旬開始出貨，之後的訂單在確認付款後 7 天內出貨。
               </p>
             </details>
             <details>
