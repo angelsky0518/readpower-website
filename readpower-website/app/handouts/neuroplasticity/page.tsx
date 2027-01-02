@@ -1546,7 +1546,7 @@ export default function PreorderPage() {
             <p>感謝每一位家長尊重原創教材，也謝謝您支持讀力閱讀持續為孩子們設計更多優質的閱讀內容。</p>
           </div>
         </section>
-        <About />
+        <About us />
         <section style={{ background: "#fff" }}>
           <div
             style={{

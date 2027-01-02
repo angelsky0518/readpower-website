@@ -88,6 +88,11 @@ export default function LoginPage() {
             <a href="https://line.me/R/ti/p/@133exwni" target="_blank" rel="noopener noreferrer">
               用 LINE 聯繫老師
             </a>
+            <br />
+            美國的家長請
+            <a href="https://www.instagram.com/readpoweredu" target="_blank" rel="noopener noreferrer">
+              用 IG 私訊老師
+            </a>
           </p>
         </div>
         <p className="center">

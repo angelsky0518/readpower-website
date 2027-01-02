@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LINE_URL } from "@/lib/links";
+import { IG_URL, LINE_URL } from "@/lib/links";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -13,7 +13,11 @@ const Contact = () => (
       官方 LINE
     </a>
     或 Email（
-    <a href="mailto:readpower.edu@gmail.com">readpower.edu@gmail.com</a>）
+    <a href="mailto:readpower.edu@gmail.com">readpower.edu@gmail.com</a>，美國的家長請用{" "}
+    <a href={IG_URL} target="_blank" rel="noopener noreferrer">
+      Instagram 私訊
+    </a>
+    ）
   </>
 );
 
@@ -33,7 +37,11 @@ export default function PolicyPage() {
             <a href={LINE_URL} target="_blank" rel="noopener noreferrer">
               官方 LINE
             </a>
-            問老師。
+            問老師，美國的家長請用{" "}
+            <a href={IG_URL} target="_blank" rel="noopener noreferrer">
+              Instagram 私訊
+            </a>
+            。
           </p>
 
           <h3>收到的教材有問題</h3>

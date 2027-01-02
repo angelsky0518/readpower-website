@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import About from "@/components/About";
-import { LINE_URL } from "@/lib/links";
+import { IG_URL, LINE_URL } from "@/lib/links";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
@@ -18,6 +18,13 @@ export default function ContactPage() {
           <a href={LINE_URL} target="_blank" rel="noopener noreferrer" className="button">
             加入官方 LINE
           </a>
+          <p>
+            美國的家長，請用
+            <a href={IG_URL} target="_blank" rel="noopener noreferrer">
+              Instagram 私訊
+            </a>
+            和老師聯絡。
+          </p>
           <dl className="contact-list">
             <div>
               <dt>Email</dt>

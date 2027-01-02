@@ -1,5 +1,7 @@
+import { IG_URL } from "@/lib/links";
 /** 「關於讀力閱讀」。放在哪一頁都會帶上課照片，和首頁同一張。 */
-export default function About() {
+/** us：頁面也有美國家長看時，加上 IG 聯絡方式。 */
+export default function About({ us = false }: { us?: boolean }) {
   return (
     <section className="about">
       <div className="about-inner">
@@ -38,6 +40,15 @@ export default function About() {
           >
             用 LINE 詢問老師
           </a>
+          {us && (
+            <p>
+              美國的家長，請用
+              <a href={IG_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
+                Instagram 私訊
+              </a>
+              問老師。
+            </p>
+          )}
         </div>
       </div>
     </section>

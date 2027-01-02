@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
-import { LINE_URL } from "@/lib/links";
+import { IG_URL } from "@/lib/links";
 import { UsFlag } from "@/components/Flags";
 import OrderPolicy from "@/components/OrderPolicy";
 import SiteShell from "@/components/SiteShell";
@@ -157,8 +157,8 @@ export default function BuyUSPage() {
             </div>
             <p>
               有問題可以
-              <a href={LINE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
-                先用 LINE 問老師
+              <a href={IG_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
+                先用 Instagram 私訊問老師
               </a>
             </p>
             <OrderPolicy />
@@ -407,7 +407,7 @@ export default function BuyUSPage() {
             </h3>
             <ul style={{ margin: "0", paddingLeft: "20px" }}>
               <li>前 15 筆訂單，每組都是早鳥價 US$39，依照完成訂購及付款確認的順序保留。</li>
-              <li>請務必確認收件地址及聯絡資訊正確。如需修改，請於出貨前聯繫老師。</li>
+              <li>請務必確認收件地址及聯絡資訊正確。如需修改，請於出貨前用 Instagram 私訊老師。</li>
               <li>提供的是繁體中文紙本教材及線上教學影片，不提供可下載的 PDF。</li>
             </ul>
           </div>
@@ -594,7 +594,7 @@ export default function BuyUSPage() {
               href: "#signup",
               label: "前往填寫訂購表單",
             },
-            { href: LINE_URL, label: "用 LINE 問老師", light: true },
+            { href: IG_URL, label: "用 IG 私訊問老師", light: true },
           ]}
         />
       </main>

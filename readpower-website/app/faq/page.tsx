@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import CourseFaq from "@/components/CourseFaq";
-import { LINE_URL } from "@/lib/links";
+import { IG_URL, LINE_URL } from "@/lib/links";
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
@@ -28,7 +28,7 @@ export default function FaqPage() {
             <details>
               <summary>台灣版怎麼訂購和付款？</summary>
               <p>
-                先填寫訂購表單，不需先付款。老師會用 Email 寄出下單連結，收到後請在 48
+                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到後請在 48
                 小時內完成下單，再到 7-ELEVEN 取貨付款。
               </p>
             </details>
@@ -69,10 +69,17 @@ export default function FaqPage() {
               <p>老師確認付款後會開通帳號，登入官網就能觀看。影片包含在教材售價內，不限時間，隨時都能看。</p>
             </details>
           </div>
-          <p>沒有找到答案嗎？可以直接問老師。</p>
+          <p>沒有找到答案嗎？可以直接用官方 LINE 問老師。</p>
           <a href={LINE_URL} target="_blank" rel="noopener noreferrer" className="button">
             用 LINE 問老師
           </a>
+          <p>
+            美國的家長，請用
+            <a href={IG_URL} target="_blank" rel="noopener noreferrer">
+              Instagram 私訊
+            </a>
+            問老師。
+          </p>
         </div>
       </main>
     </SiteShell>
