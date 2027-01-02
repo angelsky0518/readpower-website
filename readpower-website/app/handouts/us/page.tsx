@@ -606,10 +606,10 @@ export default function BuyUSPage() {
           actions={[
             {
               href: "#signup",
-              label: "前往填寫訂購表單",
+              label: "填寫訂購表單",
             },
-            { href: IG_URL, label: "用 IG 問老師", light: true },
-            { href: LINE_URL, label: "用 LINE 問老師", light: true },
+            { href: IG_URL, label: "IG 詢問", light: true },
+            { href: LINE_URL, label: "LINE 詢問", light: true },
           ]}
         />
       </main>
