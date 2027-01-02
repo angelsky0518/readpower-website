@@ -10,12 +10,6 @@ export const metadata: Metadata = {
   openGraph: { images: ["/images/share-handouts.jpg"] },
 };
 
-/** 初級版內頁。進階版完成後，在頁面下方的「進階版」換上圖片。 */
-const samples = [
-  ["/images/sample-1.jpg", "注音故事，從福吉的煩惱開始"],
-  ["/images/sample-2.jpg", "把不開心的想法，換個角度想"],
-];
-
 export default function PreorderPage() {
   return (
     <SiteShell active="/handouts">
@@ -584,48 +578,6 @@ export default function PreorderPage() {
             <p>
               <b>重點擷取｜深度理解｜歸納整合｜推斷預測｜邏輯表達｜批判思考</b>
             </p>
-          </div>
-        </section>
-        <section style={{ background: "#fff" }}>
-          <div
-            style={{
-              boxSizing: "border-box",
-              width: "100%",
-              maxWidth: "960px",
-              margin: "0 auto",
-              padding: "56px 20px",
-            }}
-          >
-            <h2
-              style={{
-                display: "table",
-                margin: "0 0 24px",
-                fontSize: "28px",
-                lineHeight: "1.5",
-                padding: "8px 24px",
-                borderRadius: "14px",
-                background: "#FBE7A1",
-              }}
-            >
-              先看看講義內頁
-            </h2>
-            <h3 className="open-title">🧡 初級版</h3>
-            <div className="samples">
-              {samples.map(([image, text]) => (
-                <figure key={image}>
-                  <a href={image} target="_blank" rel="noopener noreferrer">
-                    <img src={image} alt={`初級版內頁：${text}`} loading="lazy" />
-                  </a>
-                  <figcaption>{text}</figcaption>
-                </figure>
-              ))}
-            </div>
-            <p className="small">點圖片可以放大。</p>
-            <h3 className="open-title">💙 進階版</h3>
-            <div className="samples">
-              <div className="sample-soon">進階版內頁準備中</div>
-              <div className="sample-soon">進階版內頁準備中</div>
-            </div>
           </div>
         </section>
         <section style={{ background: "#D4E6FC" }}>

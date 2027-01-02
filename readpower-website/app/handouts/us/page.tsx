@@ -129,13 +129,13 @@ export default function BuyUSPage() {
                   。
                 </li>
                 <li>
-                  把付款完成的截圖，用{" "}
+                  把付款完成的截圖和訂購人姓名，用{" "}
                   <a
-                    href="https://www.facebook.com/share/1CyN2M722t/?mibextid=wwXIfr"
+                    href="https://www.instagram.com/readpoweredu"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Facebook Messenger
+                    Instagram 私訊
                   </a>{" "}
                   傳給老師。
                 </li>
@@ -333,18 +333,18 @@ export default function BuyUSPage() {
                 </b>
               </div>
               <div>
-                <b>透過 Facebook Messenger 確認付款</b>
+                <b>用 Instagram 私訊確認付款</b>
                 <br />
                 {
-                  "私訊讀力閱讀 Facebook 粉絲專頁，提供訂購人姓名，以及付款成功截圖或 PayPal 交易編號。老師核對無誤後，會回覆訂單確認訊息。 "
+                  "私訊讀力閱讀 Instagram（@readpoweredu），提供訂購人姓名，以及付款成功截圖或 PayPal 交易編號。老師核對無誤後，會回覆訂單確認訊息。 "
                 }
                 <a
-                  href="https://www.facebook.com/share/1CyN2M722t/?mibextid=wwXIfr"
+                  href="https://www.instagram.com/readpoweredu"
                   target="_blank"
                   rel="noopener"
                   style={{ color: "#52638E", fontWeight: "700" }}
                 >
-                  打開 Facebook 粉絲專頁
+                  打開讀力閱讀 Instagram
                 </a>
               </div>
             </div>

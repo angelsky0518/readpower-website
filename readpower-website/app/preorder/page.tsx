@@ -27,7 +27,7 @@ const versions = [
 
 const steps = [
   ["填寫訂購表單", "不需先付款。"],
-  ["老師以 Email 寄出賣貨便下單連結", "預計 2027 年 1 月中旬起，依填表順序寄送，初級版和進階版時間相同。"],
+  ["老師以 Email 寄出下單連結", "預計 2027 年 1 月中旬起，依填表順序寄送，初級版和進階版時間相同。"],
   ["收到 Email 後，請於 48 小時內完成下單，訂單才算成立", ""],
   ["到 7-ELEVEN 取貨付款", ""],
   ["老師確認付款後開通帳號", "登入官網即可觀看影片。"],
@@ -106,7 +106,7 @@ export default function PreorderPage() {
           <h2>填寫訂購表單</h2>
           <div className="notice">
             <b>重要：填完表單還沒有完成購買</b>
-            <p>表單填寫完後，老師會用 Email 傳賣貨便的連結給您。收到連結後，才能到賣貨便購買。</p>
+            <p>表單填寫完後，老師會用 Email 傳下單連結給您。收到連結並完成下單後，訂單才算成立。</p>
           </div>
           <div id="forms" className="forms">
             <a className="form-button dark" href={TAIWAN_FORM} target="_blank" rel="noopener noreferrer">

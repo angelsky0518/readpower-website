@@ -113,10 +113,6 @@ body:has(.action-bar) .site-footer { padding-bottom: 120px; }
 
 /* 講義介紹 */
 .more > summary { display: inline-block; padding: 10px 0; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
-.samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
-.samples figure { margin: 0; }
-.samples img { display: block; width: 100%; border: 2px solid #b7cae3; border-radius: 12px; box-sizing: border-box; }
-.samples figcaption { margin-top: 6px; }
 @media (max-width: 600px) {
   .open-list { grid-template-columns: 1fr 1fr; gap: 8px; }
   .open-list li { padding: 10px 12px; font-size: 14px; }
@@ -152,7 +148,6 @@ h1.title { font-size: 36px; }
 .about { background: #d4e6fc; }
 .about-inner { box-sizing: border-box; max-width: 960px; margin: 0 auto; padding: 56px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px; align-items: center; }
 .about img { display: block; width: 100%; border-radius: 32px; }
-.sample-soon { display: flex; align-items: center; justify-content: center; aspect-ratio: 842 / 595; box-sizing: border-box; border: 2px dashed #b7cae3; border-radius: 12px; font-weight: 700; }
 .forms .form-button { max-width: 420px; }
 .forms p { text-align: left; }
 

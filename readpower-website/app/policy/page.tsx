@@ -29,7 +29,7 @@ export default function PolicyPage() {
             退換貨說明
           </h2>
           <p>
-            訂購前，請先看過教材介紹和講義內頁，確認版本適合孩子。不確定選哪個版本，可以先用
+            訂購前，請先看過教材介紹，確認版本適合孩子。不確定選哪個版本，可以先用
             <a href={LINE_URL} target="_blank" rel="noopener noreferrer">
               官方 LINE
             </a>
