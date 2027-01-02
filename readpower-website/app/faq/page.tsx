@@ -28,7 +28,7 @@ export default function FaqPage() {
             <details>
               <summary>台灣版怎麼訂購和付款？</summary>
               <p>
-                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到連結並完成下單後，訂單才算成立，再到 7-ELEVEN 取貨付款。
+                先填寫訂購表單，不需先付款。老師會用 Email 寄出賣貨便下單連結，收到連結並完成下單後，訂單才算成立，再到 7-11 取貨付款。
               </p>
             </details>
             <details>
@@ -65,7 +65,7 @@ export default function FaqPage() {
             </details>
             <details>
               <summary>怎麼看影片？可以看多久？</summary>
-              <p>老師確認付款後會開通帳號，登入官網就能觀看。影片包含在教材售價內，不限時間，隨時都能看。</p>
+              <p>台灣版在老師確認取貨後開通帳號，美國版在老師確認付款後開通帳號，登入官網就能觀看。影片包含在教材售價內，不限時間，隨時都能看。</p>
             </details>
           </div>
           <p>沒有找到答案嗎？可以直接用官方 LINE 問老師。</p>
