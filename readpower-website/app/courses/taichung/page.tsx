@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
 import { LINE_URL } from "@/lib/links";
+import { taichungCamps } from "@/lib/schedule";
 import TaichungPlace from "@/components/TaichungPlace";
 import SiteShell from "@/components/SiteShell";
 
@@ -157,310 +158,65 @@ export default function TaichungPage() {
                     三日費用
                   </th>
                 </tr>
-                <tr>
-                  <td
-                    rowSpan={3}
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      textAlign: "center",
-                      fontWeight: "700",
-                      fontSize: "17px",
-                      background: "#F3F8FF",
-                    }}
-                  >
-                    2/1（一）
-                    <br />～<br />
-                    2/3（三）
-                  </td>
-                  <td
-                    style={{
+                {taichungCamps.map((camp) =>
+                  camp.classes.map((item, index) => {
+                    const cell = {
                       border: "2px solid #B7CAE3",
                       padding: "12px 10px",
                       textAlign: "left",
                       verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    10:00–12:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>🧡 初級班</b>
-                    <br />
-                    <span
-                      style={{
-                        display: "inline-block",
-                        background: "#52638E",
-                        color: "#fff",
-                        fontSize: "13px",
-                        fontWeight: "700",
-                        lineHeight: "1.6",
-                        padding: "0 9px",
-                        borderRadius: "7px",
-                        whiteSpace: "nowrap",
-                      }}
-                    >
-                      滿班
-                    </span>
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>$3,000</b>
-                  </td>
-                </tr>
-                <tr>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    14:00–16:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    <b>💙 進階班</b>
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    <b>$3,600</b>
-                  </td>
-                </tr>
-                <tr>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    18:00–20:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>🧡 初級班</b>
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>$3,000</b>
-                  </td>
-                </tr>
-                <tr>
-                  <td
-                    rowSpan={2}
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      textAlign: "center",
-                      fontWeight: "700",
-                      fontSize: "17px",
-                      background: "#F3F8FF",
-                    }}
-                  >
-                    2/8（一）
-                    <br />～<br />
-                    2/10（三）
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    10:00–12:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    <b>💙 進階班</b>
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#0A66D6",
-                    }}
-                  >
-                    <b>$3,600</b>
-                  </td>
-                </tr>
-                <tr>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    14:00–16:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>🧡 初級班</b>
-                    <br />
-                    <span
-                      style={{
-                        display: "inline-block",
-                        background: "#52638E",
-                        color: "#fff",
-                        fontSize: "13px",
-                        fontWeight: "700",
-                        lineHeight: "1.6",
-                        padding: "0 9px",
-                        borderRadius: "7px",
-                        whiteSpace: "nowrap",
-                      }}
-                    >
-                      滿班
-                    </span>
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>$3,000</b>
-                  </td>
-                </tr>
-                <tr>
-                  <td
-                    rowSpan={1}
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      textAlign: "center",
-                      fontWeight: "700",
-                      fontSize: "17px",
-                      background: "#F3F8FF",
-                    }}
-                  >
-                    2/11（四）
-                    <br />～<br />
-                    2/13（六）
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    14:00–16:00
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>🧡 初級班</b>
-                    <br />
-                    只收一、二年級
-                  </td>
-                  <td
-                    style={{
-                      border: "2px solid #B7CAE3",
-                      padding: "12px 10px",
-                      textAlign: "left",
-                      verticalAlign: "middle",
-                      borderTop: "3px solid #52638E",
-                      color: "#C25700",
-                    }}
-                  >
-                    <b>$3,000</b>
-                  </td>
-                </tr>
+                      ...(index === 0 && { borderTop: "3px solid #52638E" }),
+                      ...(!item.full && { color: item.level === "初級" ? "#C25700" : "#0A66D6" }),
+                    } as const;
+                    const cellClass = item.full ? "slot full" : undefined;
+                    return (
+                      <tr key={camp.start + item.time}>
+                        {index === 0 && (
+                          <td
+                            rowSpan={camp.classes.length}
+                            style={{
+                              border: "2px solid #B7CAE3",
+                              padding: "12px 10px",
+                              verticalAlign: "middle",
+                              borderTop: "3px solid #52638E",
+                              textAlign: "center",
+                              fontWeight: "700",
+                              fontSize: "17px",
+                              background: "#F3F8FF",
+                            }}
+                          >
+                            {camp.start}
+                            <br />～<br />
+                            {camp.end}
+                          </td>
+                        )}
+                        <td className={cellClass} style={cell}>
+                          {item.time}
+                        </td>
+                        <td className={cellClass} style={cell}>
+                          <b>
+                            {item.level === "初級" ? "🧡" : "💙"} {item.level}班
+                          </b>
+                          {item.note && (
+                            <>
+                              <br />
+                              {item.note}
+                            </>
+                          )}
+                          {item.full && (
+                            <>
+                              {" "}
+                              <span className="tag">滿班</span>
+                            </>
+                          )}
+                        </td>
+                        <td className={cellClass} style={cell}>
+                          <b>{item.price}</b>
+                        </td>
+                      </tr>
+                    );
+                  }),
+                )}
               </tbody>
             </table>
             <p>三個時段課程皆不同，可以報名多個時段。</p>
