@@ -10,7 +10,7 @@ export type ClassSlot = {
 /** 新竹課表。以公開報名表標示的「已滿」為準。 */
 export const hsinchuClasses: ClassSlot[] = [
   { day: "二", period: "晚上", level: "初級", time: "18:30–20:00", full: true },
-  { day: "三", period: "下午", level: "初級", time: "13:30–15:00", full: true },
+  { day: "三", period: "下午", level: "初級", time: "13:30–15:00", full: false },
   { day: "三", period: "下午", level: "進階", time: "15:30–17:00", full: false },
   { day: "三", period: "晚上", level: "進階", time: "18:30–20:00", full: false },
   { day: "四", period: "下午", level: "初級", time: "13:30–15:00", full: false },
