@@ -112,7 +112,7 @@ export default function BuyUSPage() {
             <p style={{ margin: "0" }}>
               <b style={{ fontSize: "36px" }}>US$49</b>／組，境內免運費
             </p>
-            <p>前 15 組早鳥優惠 US$39，每組現省 US$10</p>
+            <p>前 15 筆訂單享早鳥優惠，每組 US$39，現省 US$10</p>
             <div className="notice">
               <b>重要：填完表單還沒有完成訂購</b>
               <ol>
@@ -406,7 +406,7 @@ export default function BuyUSPage() {
               訂購注意事項
             </h3>
             <ul style={{ margin: "0", paddingLeft: "20px" }}>
-              <li>每個家庭限享一組早鳥優惠，依照完成訂購及付款確認的順序保留。</li>
+              <li>前 15 筆訂單，每組都是早鳥價 US$39，依照完成訂購及付款確認的順序保留。</li>
               <li>請務必確認收件地址及聯絡資訊正確。如需修改，請於出貨前聯繫老師。</li>
               <li>提供的是繁體中文紙本教材及線上教學影片，不提供可下載的 PDF。</li>
             </ul>
