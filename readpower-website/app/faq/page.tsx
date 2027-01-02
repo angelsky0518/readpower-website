@@ -42,8 +42,8 @@ export default function FaqPage() {
             <details>
               <summary>美國版怎麼訂購和付款？</summary>
               <p>
-                先填寫訂購表單，再到 PayPal 付款，最後把付款完成的截圖用 Instagram
-                私訊傳給老師。老師確認後才會出貨。
+                先填寫訂購表單，再到 PayPal 付款，最後把付款完成的截圖和訂購人姓名，用
+                Instagram 或 LINE 官方帳號私訊給老師。老師確認後才會出貨。
               </p>
             </details>
             <details>
@@ -74,7 +74,7 @@ export default function FaqPage() {
             用 LINE 問老師
           </a>
           <p>
-            美國的家長，請用
+            美國的家長，也可以用{" "}
             <a href={IG_URL} target="_blank" rel="noopener noreferrer">
               Instagram 私訊
             </a>

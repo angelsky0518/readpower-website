@@ -13,7 +13,7 @@ const Contact = () => (
       官方 LINE
     </a>
     或 Email（
-    <a href="mailto:readpower.edu@gmail.com">readpower.edu@gmail.com</a>，美國的家長請用{" "}
+    <a href="mailto:readpower.edu@gmail.com">readpower.edu@gmail.com</a>，美國的家長也可以用{" "}
     <a href={IG_URL} target="_blank" rel="noopener noreferrer">
       Instagram 私訊
     </a>
@@ -37,7 +37,7 @@ export default function PolicyPage() {
             <a href={LINE_URL} target="_blank" rel="noopener noreferrer">
               官方 LINE
             </a>
-            問老師，美國的家長請用{" "}
+            問老師，美國的家長也可以用{" "}
             <a href={IG_URL} target="_blank" rel="noopener noreferrer">
               Instagram 私訊
             </a>
@@ -71,7 +71,7 @@ export default function PolicyPage() {
               <dd>
                 台灣版：家長姓名、Email、IG／Threads 帳號、居住縣市、孩子的年級和閱讀程度。
                 <br />
-                美國版：除了上面的資料，還有 Facebook 名稱、收件人姓名、寄送地址和電話。
+                美國版：家長姓名、Email、IG／Threads 帳號、收件人姓名、寄送地址、電話、孩子的年級、閱讀程度和注音能力。
               </dd>
             </div>
             <div>

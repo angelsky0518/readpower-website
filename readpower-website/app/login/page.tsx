@@ -89,7 +89,7 @@ export default function LoginPage() {
               用 LINE 聯繫老師
             </a>
             <br />
-            美國的家長請
+            美國的家長也可以
             <a href="https://www.instagram.com/readpoweredu" target="_blank" rel="noopener noreferrer">
               用 IG 私訊老師
             </a>

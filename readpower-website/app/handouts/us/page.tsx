@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ActionBar from "@/components/ActionBar";
-import { IG_URL } from "@/lib/links";
+import { IG_URL, LINE_URL } from "@/lib/links";
 import { UsFlag } from "@/components/Flags";
 import OrderPolicy from "@/components/OrderPolicy";
 import SiteShell from "@/components/SiteShell";
@@ -116,7 +116,7 @@ export default function BuyUSPage() {
             <div className="notice">
               <b>重要：填完表單還沒有完成訂購</b>
               <ol>
-                <li>填寫訂購表單。</li>
+                <li>填寫這張訂購表單。</li>
                 <li>
                   到{" "}
                   <a
@@ -126,21 +126,21 @@ export default function BuyUSPage() {
                   >
                     PayPal 付款
                   </a>
-                  。
+                  ，請選擇正確的版本和數量。（收件人姓名和地址請和表單一致）
                 </li>
                 <li>
-                  把付款完成的截圖和訂購人姓名，用{" "}
-                  <a
-                    href="https://www.instagram.com/readpoweredu"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Instagram 私訊
+                  付款後，把付款完成的截圖和訂購人姓名私訊給老師，用{" "}
+                  <a href={IG_URL} target="_blank" rel="noopener noreferrer">
+                    Instagram
                   </a>{" "}
-                  傳給老師。
+                  或{" "}
+                  <a href={LINE_URL} target="_blank" rel="noopener noreferrer">
+                    LINE 官方帳號
+                  </a>
+                  都可以。
                 </li>
+                <li>老師確認付款後，安排出貨並開通影片帳號。</li>
               </ol>
-              <p>老師收到付款截圖並確認後，才會出貨。</p>
             </div>
             <div id="signup" className="forms">
               <a
@@ -156,10 +156,15 @@ export default function BuyUSPage() {
               </a>
             </div>
             <p>
-              有問題可以
+              有問題可以用{" "}
               <a href={IG_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
-                先用 Instagram 私訊問老師
+                Instagram
+              </a>{" "}
+              或{" "}
+              <a href={LINE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
+                LINE 官方帳號
               </a>
+              問老師
             </p>
             <OrderPolicy />
           </div>
@@ -302,7 +307,7 @@ export default function BuyUSPage() {
               <div>
                 <b>透過 PayPal 完成付款</b>
                 <br />
-                {"選擇正確的訂購數量，確認金額後付款。PayPal 的收件人姓名與寄送地址，請和訂購表單一致。 "}
+                {"選擇正確的版本和數量，確認金額後付款。PayPal 的收件人姓名與寄送地址，請和訂購表單一致。 "}
                 <a
                   href="https://www.paypal.com/ncp/payment/TSNLRRRU2QSVG"
                   target="_blank"
@@ -333,10 +338,10 @@ export default function BuyUSPage() {
                 </b>
               </div>
               <div>
-                <b>用 Instagram 私訊確認付款</b>
+                <b>私訊老師確認付款</b>
                 <br />
                 {
-                  "私訊讀力閱讀 Instagram（@readpoweredu），提供訂購人姓名，以及付款成功截圖或 PayPal 交易編號。老師核對無誤後，會回覆訂單確認訊息。 "
+                  "用 Instagram 或 LINE 官方帳號私訊老師，提供訂購人姓名，以及付款成功截圖或 PayPal 交易編號。老師核對無誤後，會回覆訂單確認訊息。 "
                 }
                 <a
                   href="https://www.instagram.com/readpoweredu"
@@ -344,7 +349,16 @@ export default function BuyUSPage() {
                   rel="noopener"
                   style={{ color: "#52638E", fontWeight: "700" }}
                 >
-                  打開讀力閱讀 Instagram
+                  打開 Instagram
+                </a>
+                ｜
+                <a
+                  href={LINE_URL}
+                  target="_blank"
+                  rel="noopener"
+                  style={{ color: "#52638E", fontWeight: "700" }}
+                >
+                  打開 LINE 官方帳號
                 </a>
               </div>
             </div>
@@ -370,7 +384,7 @@ export default function BuyUSPage() {
               <div>
                 <b>等待教材寄達</b>
                 <br />
-                教材寄出後，會提供物流追蹤資訊。
+                老師確認付款後，安排出貨並開通影片帳號。教材寄出後，會提供物流追蹤資訊。
               </div>
             </div>
             <h3
@@ -407,7 +421,7 @@ export default function BuyUSPage() {
             </h3>
             <ul style={{ margin: "0", paddingLeft: "20px" }}>
               <li>前 15 筆訂單，每組都是早鳥價 US$39，依照完成訂購及付款確認的順序保留。</li>
-              <li>請務必確認收件地址及聯絡資訊正確。如需修改，請於出貨前用 Instagram 私訊老師。</li>
+              <li>請務必確認收件地址及聯絡資訊正確。如需修改，請於出貨前用 Instagram 或 LINE 官方帳號告訴老師。</li>
               <li>提供的是繁體中文紙本教材及線上教學影片，不提供可下載的 PDF。</li>
             </ul>
           </div>
@@ -594,7 +608,8 @@ export default function BuyUSPage() {
               href: "#signup",
               label: "前往填寫訂購表單",
             },
-            { href: IG_URL, label: "用 IG 私訊問老師", light: true },
+            { href: IG_URL, label: "用 IG 問老師", light: true },
+            { href: LINE_URL, label: "用 LINE 問老師", light: true },
           ]}
         />
       </main>

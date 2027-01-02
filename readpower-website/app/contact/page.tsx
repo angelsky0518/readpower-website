@@ -19,7 +19,7 @@ export default function ContactPage() {
             加入官方 LINE
           </a>
           <p>
-            美國的家長，請用
+            美國的家長，也可以用{" "}
             <a href={IG_URL} target="_blank" rel="noopener noreferrer">
               Instagram 私訊
             </a>

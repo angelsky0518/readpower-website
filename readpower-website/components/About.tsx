@@ -42,7 +42,7 @@ export default function About({ us = false }: { us?: boolean }) {
           </a>
           {us && (
             <p>
-              美國的家長，請用
+              美國的家長，也可以用{" "}
               <a href={IG_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#52638E" }}>
                 Instagram 私訊
               </a>
